@@ -271,6 +271,46 @@ LP.brandAliases = {
 
 LP.products = [
   {
+    id: "huda-beauty-baby-bake-mini-loose-powder", brand: "huda-beauty", category: "face", badges: ["new"], stock: "ready",
+    images: 3, post: "", added: "2026-12-01",
+    shades: [{ name: "Sugar Cookie", color: "#967C79" }, { name: "Cherry Blossom", color: "#A58482" }, { name: "Banana Bread", color: "#B19782" }, { name: "Kunafa", color: "#AB8867" }],
+    shadesReady: ["Sugar Cookie"],
+    name: { ar: "Baby Bake Mini Easy Bake Loose Powder", en: "Baby Bake Mini Easy Bake Loose Powder" },
+    desc: { ar: "بودرة تثبيت لوز من هدى بيوتي بحجم صغير للشنتة، بتثبّت المكياج وبتنعّم المسام، ومعها إسفنجة صغيرة.", en: "Huda Beauty's mini loose baking and setting powder, a travel size that sets makeup and blurs pores, with a mini sponge inside." }
+  },
+  {
+    id: "dkny-remy-shoulder-bag-black", brand: "dkny", category: "bags", badges: ["new"], stock: "ready",
+    images: 4, post: "", added: "2026-12-01",
+    name: { ar: "Remy Shoulder Bag (Black)", en: "Remy Shoulder Bag (Black)" },
+    desc: { ar: "شنتة كتف من DKNY باللون الأسود مع لوغو ذهبي وسحّاب من فوق.", en: "A black DKNY shoulder bag with a gold logo and a top zip." }
+  },
+  {
+    id: "michael-kors-jet-set-travel-medium-logo-dome-crossbody-vanilla", brand: "michael-kors", category: "bags", badges: ["new"], stock: "ready",
+    images: 4, post: "", added: "2026-12-01",
+    name: { ar: "Jet Set Travel Medium Logo Dome Crossbody Bag (Vanilla)", en: "Jet Set Travel Medium Logo Dome Crossbody Bag (Vanilla)" },
+    desc: { ar: "شنتة كروس من مايكل كورس بلون فانيلا بمونوغرام MK وجيبة أمامية مايلة.", en: "A vanilla Michael Kors logo crossbody with a slanted front pocket." }
+  },
+  {
+    id: "mac-macximal-silky-matte-lipstick", brand: "mac", category: "lips", badges: ["new"], stock: "ready",
+    images: 3, post: "", added: "2026-12-01",
+    shades: [{ name: "Velvet Teddy", color: "#9E554E" }, { name: "Warm Teddy", color: "#8F4F47" }],
+    shadesReady: [],
+    name: { ar: "M·A·Cximal Silky Matte Lipstick", en: "M·A·Cximal Silky Matte Lipstick" },
+    desc: { ar: "روج مات من ماك بقوام ناعم وتغطية كاملة، بيثبت لساعات وما بينشّف الشفايف.", en: "M·A·C's silky matte lipstick with full coverage that lasts for hours without drying lips." }
+  },
+  {
+    id: "guess-quilted-half-moon-shoulder-bag-black", brand: "guess", category: "bags", badges: ["new"], stock: "ready", hidden: true,
+    images: 1, post: "", added: "2026-12-01",
+    name: { ar: "Quilted Flap Shoulder Bag (Black)", en: "Quilted Flap Shoulder Bag (Black)" },
+    desc: { ar: "شنتة كتف من Guess سوداء مبطّنة بقلبة.", en: "A black quilted Guess shoulder bag with a flap." }
+  },
+  {
+    id: "michael-kors-logo-belt-grey", brand: "michael-kors", category: "accessories", badges: ["new"], stock: "ready", hidden: true,
+    images: 1, post: "", added: "2026-12-01",
+    name: { ar: "Logo Belt (Grey)", en: "Logo Belt (Grey)" },
+    desc: { ar: "حزام من مايكل كورس بمونوغرام MK وبكلة دائرية.", en: "A Michael Kors logo belt with a round MK buckle." }
+  },
+  {
     id: "dkny-hadlee-small-tote-winter-sky", brand: "dkny", category: "bags", badges: ["new"], stock: "ready",
     price: 80, images: 5, post: "", added: "2026-11-30",
     name: { ar: "Hadlee Small Tote (Winter Sky)", en: "Hadlee Small Tote (Winter Sky)" },
@@ -415,8 +455,8 @@ LP.products = [
     desc: { ar: "باليت ظلال عيون من توفيسد. متوفرة بنسختين، The Natural Nudes و Sunset Stripped، اختاري اللي بدك ياها.", en: "A Too Faced eyeshadow palette. Comes in two versions, The Natural Nudes and Sunset Stripped: pick yours below." }
   },
   {
-    id: "calvin-klein-crossbody-bag-with-monogram-pouch-mauve", brand: "calvin-klein", category: "bags", badges: ["new"], stock: "preorder",
-    images: 6, post: "", added: "2026-11-30",
+    id: "calvin-klein-crossbody-bag-with-monogram-pouch-mauve", brand: "calvin-klein", category: "bags", badges: ["new"], stock: "ready",
+    images: 7, post: "", added: "2026-11-30",
     name: { ar: "Zulle Top Zipper Camera Bag (Thistle)", en: "Zulle Top Zipper Camera Bag (Thistle)" },
     desc: { ar: "شنتة كاميرا Zulle من كالفن كلاين بسحاب من فوق، ومعها جزدان صغير بشعار CK. أصلية وجايبينها من أمريكا.", en: "The Calvin Klein Zulle top-zip camera bag with a small CK signature hang-off pouch. Authentic, brought from the US." }
   },
@@ -998,7 +1038,7 @@ LP.products = [
   },
   {
     id: "dr-melaxin-calcium-dark-spot-cover-eye-cream", brand: "dr-melaxin", category: "skincare", badges: ["new"], stock: "ready",
-    images: 6, post: "", added: "2026-11-26",
+    images: 7, post: "", added: "2026-11-26",
     name: { ar: "Calcium Dark Spot Cover Eye Cream", en: "Calcium Dark Spot Cover Eye Cream" },
     desc: { ar: "كريم عيون Calcium من Dr.Melaxin للهالات والبقع الداكنة.", en: "Dr.Melaxin Calcium eye cream for dark circles and dark spots." }
   },
@@ -2382,7 +2422,7 @@ LP.products = [
   },
   {
     id: "huda-beauty-faux-filler-extra-shine-lip-gloss", brand: "huda-beauty", category: "lips", badges: [], stock: "preorder",
-    price: 27, images: 11, post: "DXSPJXYCJxz", added: "2026-04-18",
+    price: 27, images: 12, post: "DXSPJXYCJxz", added: "2026-04-18",
     shades: [{ name: "LightCealer", color: "#F1C1AD" }, { name: "MidCealer", color: "#E8AE99" }, { name: "RichCealer", color: "#CC8B6E" }, { name: "Glassy", color: "#E3C2BD" }, { name: "She Glitzy", color: "#E3C3BD" }, { name: "UUU-Baby", color: "#F5A5B1" }, { name: "Sugar Baby", color: "#E28D92" }, { name: "She Flirty", color: "#DC9B9B" }, { name: "Honey", color: "#DC9072" }, { name: "Foxy", color: "#BB5E4A" }, { name: "Bombshell", color: "#B15D5C" }, { name: "Posh", color: "#8E5153" }, { name: "She Fire", color: "#895550" }, { name: "Coco", color: "#764A36" }],
     name: { ar: "Faux Filler Extra Shine Lip Gloss", en: "Faux Filler Extra Shine Lip Gloss" },
     desc: { ar: "جلوس من Huda Beauty بيعطي لمعة خرافية مع تأثير فيلر للشفايف يرطب ويكبّر الشفايف بشكل طبيعي، وبيجي بثلاث درجات تناسب الكل: Lightcealer، Midcealer، وRichcealer بيعطي جلوسي لوك من أول سوايب.", en: "A plumping, hydrating high-shine lip gloss with a lip-filler effect, in Lightcealer, Midcealer and Richcealer." }
@@ -2607,8 +2647,8 @@ LP.products = [
     desc: { ar: "محفظة نسائية أصلية من Guess، حجمها عملي وفيها مكان للكروت والمصاري. جايبينها من أمريكا مع التاغ.", en: "An authentic Guess women's wallet with room for cards and cash. Brought from the US with tags." }
   },
   {
-    id: "michael-kors-wallet-phone-case", brand: "michael-kors", category: "wallets", badges: [], stock: "preorder",
-    price: 65, images: 3, post: "", added: "2026-03-13",
+    id: "michael-kors-wallet-phone-case", brand: "michael-kors", category: "wallets", badges: [], stock: "ready",
+    price: 65, images: 4, post: "", added: "2026-03-13",
     name: { ar: "Jet Set Large Nylon Smartphone Wristlet (Black)", en: "Jet Set Large Nylon Smartphone Wristlet (Black)" },
     desc: { ar: "محفظة نسائية أصلية من Michael Kors، حجمها عملي وفيها مكان للكروت والمصاري. جايبينها من أمريكا مع التاغ.", en: "An authentic Michael Kors women's wallet with room for cards and cash. Brought from the US with tags." }
   },
@@ -2631,14 +2671,14 @@ LP.products = [
     desc: { ar: "شنتة كروس عملية بتنلبس كروس أو على الكتف، أصلية من Guess وجايبينها من أمريكا مع التاغ.", en: "A practical crossbody you can wear across the body or on the shoulder. Authentic Guess, brought from the US with tags." }
   },
   {
-    id: "guess-g-logo-canvas-tote-bag-beige-and-camel", brand: "guess", category: "bags", badges: [], stock: "preorder",
-    price: 85, images: 8, post: "", added: "2026-03-13",
+    id: "guess-g-logo-canvas-tote-bag-beige-and-camel", brand: "guess", category: "bags", badges: [], stock: "ready",
+    price: 85, images: 9, post: "", added: "2026-03-13",
     name: { ar: "G Status Canvas Tote (Natural/Cognac)", en: "G Status Canvas Tote (Natural/Cognac)" },
     desc: { ar: "شنتة توت واسعة بتوسع كل أغراضك، أصلية من Guess وجايبينها من أمريكا مع التاغ.", en: "A roomy tote that fits all your everyday essentials. Authentic Guess, brought from the US with tags." }
   },
   {
-    id: "guess-g-logo-canvas-tote-bag-white", brand: "guess", category: "bags", badges: [], stock: "preorder",
-    price: 85, images: 8, post: "", added: "2026-03-13",
+    id: "guess-g-logo-canvas-tote-bag-white", brand: "guess", category: "bags", badges: [], stock: "ready",
+    price: 85, images: 9, post: "", added: "2026-03-13",
     name: { ar: "G Status Canvas Tote (Off White)", en: "G Status Canvas Tote (Off White)" },
     desc: { ar: "شنتة توت واسعة بتوسع كل أغراضك، أصلية من Guess وجايبينها من أمريكا مع التاغ.", en: "A roomy tote that fits all your everyday essentials. Authentic Guess, brought from the US with tags." }
   },
