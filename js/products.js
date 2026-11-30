@@ -530,9 +530,15 @@ LP.products = [
   },
   {
     id: "guess-wallet-in-gift-box-burgundy", brand: "guess", category: "wallets", badges: ["new"], stock: "ready",
-    price: 40, images: 4, post: "", added: "2026-11-29",
+    price: 40, images: 2, post: "", added: "2026-11-29",
     name: { ar: "Wallet in Gift Box (Burgundy)", en: "Wallet in Gift Box (Burgundy)" },
     desc: { ar: "محفظة من Guess بعلبة هدية.", en: "A Guess wallet that comes in a gift box." }
+  },
+  {
+    id: "guess-snap-wallet-in-gift-box-beige", brand: "guess", category: "wallets", badges: [], stock: "ready", hidden: true,
+    price: 40, images: 2, post: "", added: "2026-11-29",
+    name: { ar: "Snap Wallet in Gift Box (Beige)", en: "Snap Wallet in Gift Box (Beige)" },
+    desc: { ar: "محفظة بيج من Guess بكبسة، بتيجي بعلبة هدية.", en: "A beige Guess snap wallet that comes in a gift box." }
   },
   {
     id: "billie-eilish-eilish-eau-de-parfum", brand: "billie-eilish", category: "fragrance", badges: ["new"], stock: "preorder",
@@ -3355,9 +3361,15 @@ LP.products = [
   },
   {
     id: "guess-logo-plaque-zip-wallet", brand: "guess", category: "wallets", badges: [], stock: "ready",
-    price: 35, images: 6, post: "", added: "2025-10-11",
+    price: 35, images: 5, post: "", added: "2025-10-11",
     name: { ar: "Abre Zip Around Wallet (Charcoal)", en: "Abre Zip Around Wallet (Charcoal)" },
     desc: { ar: "محفظة نسائية أصلية من Guess، حجمها عملي وفيها مكان للكروت والمصاري. جايبينها من أمريكا مع التاغ.", en: "An authentic Guess women's wallet with room for cards and cash. Brought from the US with tags." }
+  },
+  {
+    id: "guess-small-zip-wallet-black", brand: "guess", category: "wallets", badges: [], stock: "ready", hidden: true,
+    price: 35, images: 1, post: "", added: "2025-10-11",
+    name: { ar: "Small Zip Wallet (Black)", en: "Small Zip Wallet (Black)" },
+    desc: { ar: "محفظة صغيرة سوداء من Guess بسحّاب وشعار G محفور.", en: "A small black Guess zip wallet with an embossed G logo." }
   },
   {
     id: "guess-logo-card-holder-black", brand: "guess", category: "wallets", badges: [], stock: "preorder",
@@ -3600,11 +3612,17 @@ LP.products = [
   },
   {
     id: "tommy-hilfiger-mens-leather-wallet-with-gift-box", brand: "tommy-hilfiger", category: "men", badges: [], stock: "ready",
-    price: 45, images: 11, post: "", added: "2021-04-02",
+    price: 45, images: 10, post: "", added: "2021-04-02",
     shades: [{ name: "Brown", color: "#817878" }, { name: "Black (Eton)", color: "#38383A" }, { name: "Black (Cambridge)", color: "#19191C" }],
     shadesReady: ["Brown"],
     name: { ar: "Men's Leather Wallet with Gift Box", en: "Men's Leather Wallet with Gift Box" },
     desc: { ar: "هدية رجالية أصلية من Tommy Hilfiger، بتزبط كهدية للعيد أو المناسبات.", en: "An authentic Tommy Hilfiger men's piece — an easy gift for Eid or any occasion." }
+  },
+  {
+    id: "tommy-hilfiger-mens-leather-wallet-cognac", brand: "tommy-hilfiger", category: "men", badges: [], stock: "ready", hidden: true,
+    price: 45, images: 1, post: "", added: "2021-04-02",
+    name: { ar: "Men's Leather Wallet with Gift Box (Cognac)", en: "Men's Leather Wallet with Gift Box (Cognac)" },
+    desc: { ar: "محفظة رجالية جلد من Tommy Hilfiger بلون كونياك، بتيجي بعلبة هدية.", en: "A cognac Tommy Hilfiger men's leather wallet that comes in a gift box." }
   },
   {
     id: "tommy-hilfiger-mens-reversible-belt-gift-box", brand: "tommy-hilfiger", category: "men", badges: [], stock: "preorder",
