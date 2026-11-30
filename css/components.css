@@ -315,18 +315,45 @@ dialog[open]::backdrop { opacity: 1; transition-duration: var(--duration-sheet);
   object-fit: cover;
   transition: opacity var(--duration-slow) var(--ease);
 }
-.card__media img + img { opacity: 0; }
+.card__media > img + img { opacity: 0; }
 @media (hover: hover) {
-  .card:hover .card__media img + img { opacity: 1; }
+  .card:hover .card__media > img + img { opacity: 1; }
 }
+/* On a phone: swipe through the photos; above the name's link, which covers the rest of the card */
+.card__track {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.card__track::-webkit-scrollbar { display: none; }
+.card__media .card__track img { position: static; flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; }
+.card__dots {
+  position: absolute;
+  bottom: var(--space-2);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+  display: flex;
+  gap: var(--space-1);
+  pointer-events: none;
+}
+.card__dots span { width: var(--space-1); height: var(--space-1); border-radius: var(--radius-pill); background: var(--color-border-strong); transition: background var(--duration) var(--ease); }
+.card__dots span.is-active { background: var(--color-ink); }
 .card__badges {
   position: absolute;
+  pointer-events: none;
   top: var(--space-3);
   inset-inline-start: var(--space-3);
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-1);
-  z-index: 1;
+  z-index: 2;   /* above the swipe row */
 }
 .card__body {
   display: grid;
@@ -415,7 +442,7 @@ dialog[open]::backdrop { opacity: 1; transition-duration: var(--duration-sheet);
 .badge--preorder { background: var(--color-preorder-soft); color: var(--color-preorder); }
 .badge--soldout { background: var(--color-ink); color: var(--color-on-ink); box-shadow: none; }
 .card.is-sold-out .card__img { opacity: 0.6; }
-.card.is-sold-out .card__img + .card__img { opacity: 0; }
+.card.is-sold-out .card__media > .card__img + .card__img { opacity: 0; }
 
 /* ---------- Notice: a short message with an icon (no returns; pre-order deposit) ---------- */
 .notice {

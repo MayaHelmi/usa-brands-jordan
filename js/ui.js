@@ -247,6 +247,27 @@ LP.badgesHtml = function (p) {
   ].filter(Boolean).slice(0, 2).join("");
 };
 
+// A card's photos. With a mouse: the first, and the second on hover. On a phone: a row of up to
+// CARD_SWIPE_MAX photos to swipe through, with dots; a tap on one opens the product.
+const CARD_SWIPE_MAX = 5;
+LP.cardPhotos = function (p, imgs, alt, eager) {
+  const first = '<img class="card__img" ' + LP.imgAttrs(imgs[0], "card") + ' alt="' + alt + '"' + (eager ? ' fetchpriority="high"' : ' loading="lazy"') + ' decoding="async" width="800" height="800">';
+  const more = src => '<img class="card__img" ' + LP.imgAttrs(src, "card") + ' alt="" loading="lazy" decoding="async" width="800" height="800">';
+  if (LP.canHover) return first + (imgs[1] ? more(imgs[1]).replace("<img ", '<img aria-hidden="true" ') : "");
+  const list = imgs.slice(0, CARD_SWIPE_MAX);
+  if (list.length < 2) return first;
+  return '<a class="card__track" href="product.html?id=' + p.id + '" tabindex="-1" aria-hidden="true">' + first + list.slice(1).map(more).join("") + "</a>" +
+    '<span class="card__dots" aria-hidden="true">' + list.map((_, i) => "<span" + (i ? "" : ' class="is-active"') + "></span>").join("") + "</span>";
+};
+// Which photo a swiped card shows (scrollLeft runs negative right-to-left, so use its size)
+const trackIndex = t => Math.round(Math.abs(t.scrollLeft) / (t.clientWidth || 1));
+document.addEventListener("scroll", e => {
+  const t = e.target;
+  if (!(t instanceof Element) || !t.classList.contains("card__track")) return;
+  const i = trackIndex(t);
+  t.parentElement.querySelectorAll(".card__dots span").forEach((d, k) => d.classList.toggle("is-active", k === i));
+}, true);
+
 // level: "h2" where the cards sit straight under the page title (shop); "h3" inside a titled section.
 // eager: the cards in the first row, whose photos load straight away instead of when scrolled to
 LP.card = function (p, level, eager) {
@@ -259,8 +280,7 @@ LP.card = function (p, level, eager) {
   return '<article class="card' + (p.soldOut ? " is-sold-out" : "") + '" data-id="' + p.id + '">' +
     '<div class="card__media">' +
       (badges ? '<div class="card__badges">' + badges + "</div>" : "") +
-      '<img class="card__img" ' + LP.imgAttrs(imgs[0], "card") + ' alt="' + brand + " " + name + '"' + (eager ? ' fetchpriority="high"' : ' loading="lazy"') + ' decoding="async" width="800" height="800">' +
-      (LP.canHover && imgs[1] ? '<img class="card__img" ' + LP.imgAttrs(imgs[1], "card") + ' alt="" loading="lazy" decoding="async" width="800" height="800" aria-hidden="true">' : "") +
+      LP.cardPhotos(p, imgs, brand + " " + name, eager) +
     "</div>" +
     '<div class="card__body">' +
       '<p class="card__top"><span class="card__brand">' + brand + "</span>" +
@@ -494,7 +514,11 @@ LP.markPhoto = function (img) {
   if (img) img.style.viewTransitionName = "product-photo";
 };
 // The photo showing on a card (the second one while hovered)
-const cardPhoto = card => [...card.querySelectorAll(".card__img")].reverse().find(i => !i.hidden && Number(getComputedStyle(i).opacity) > 0.5);
+const cardPhoto = card => {
+  const track = card.querySelector(".card__track");
+  if (track) return track.querySelectorAll(".card__img")[trackIndex(track)];
+  return [...card.querySelectorAll(".card__img")].reverse().find(i => !i.hidden && Number(getComputedStyle(i).opacity) > 0.5);
+};
 
 document.addEventListener("click", e => {
   const link = e.target.closest(".card a[href^='product.html']");
