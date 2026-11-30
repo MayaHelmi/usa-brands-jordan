@@ -2766,7 +2766,7 @@ LP.products = [
   },
   {
     id: "calvin-klein-logo-slides-pink", brand: "calvin-klein", category: "shoes", badges: [], stock: "preorder", hidden: true,
-    images: 2, post: "", added: "2026-02-23",
+    images: 1, post: "", added: "2026-02-23",
     name: { ar: "Logo Slides (Pink)", en: "Logo Slides (Pink)" },
     desc: { ar: "شبشب سلايد أصلي من Calvin Klein، مريح للبيت والبحر والطلعات. جايبينه من أمريكا مع التاغ.", en: "Authentic Calvin Klein slides, comfy for home, the beach and quick outings. Brought from the US with tags." }
   },

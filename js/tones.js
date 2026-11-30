@@ -301,7 +301,6 @@ LP.tones = {
   "calvin-klein-flap-shoulder-bag-black-1": "655d59.4f884811",
   "calvin-klein-flap-shoulder-bag-black-2": "584f48.e94ceb7e",
   "calvin-klein-logo-slides-pink-1": "986e6e.01993141",
-  "calvin-klein-logo-slides-pink-2": "976c6e.ec4c0130",
   "calvin-klein-mens-3-piece-wallet-set-1": "bbbbbb.14aecd5a",
   "calvin-klein-mens-3-piece-wallet-set-2": "858585.187b18cb",
   "calvin-klein-mens-3-piece-wallet-set-3": "c4c2c4.b48aeed2",
