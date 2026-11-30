@@ -1,0 +1,86 @@
+/* =========================================================
+   Effects: scroll reveal,
+   fly-to-bag,
+   seasonal decor
+   Uses tokens only.
+   ========================================================= */
+
+/* ---------- Scroll reveal ---------- */
+/* The wipe clips the element's contents, not the element itself,
+   so the browser still sees it on screen and can trigger the reveal */
+/* The stagger delay is its own property (--reveal-delay), so it never delays an element's other transitions */
+.has-reveal [data-reveal="wipe"] > * { transition: clip-path var(--reveal-duration) var(--ease) var(--reveal-delay, 0ms); }
+.has-reveal [data-reveal="wipe"]:not(.is-revealed) > * { clip-path: inset(0 0 100% 0); }
+.has-reveal [data-reveal="fade"] { transition: opacity var(--reveal-duration) var(--ease) var(--reveal-delay, 0ms), transform var(--reveal-duration) var(--ease) var(--reveal-delay, 0ms); }
+.has-reveal [data-reveal="fade"]:not(.is-revealed) { opacity: 0; transform: translateY(var(--reveal-shift)); }
+
+/* ---------- Appear: new content eases in instead of popping ---------- */
+@keyframes appear { from { opacity: 0; transform: translateY(var(--space-2)); } }
+
+/* ---------- Count badge bump ---------- */
+.count-badge.is-bumping { animation: badge-bump var(--duration) var(--ease); }
+@keyframes badge-bump { 0% { transform: scale(1); } 40% { transform: scale(var(--scale-bump)); } 100% { transform: scale(1); } }
+
+/* ---------- Fly-to-bag clone ---------- */
+.fly {
+  position: fixed;
+  z-index: var(--z-toast);
+  object-fit: cover;
+  pointer-events: none;
+  box-shadow: var(--shadow-pop);
+}
+
+/* ---------- Seasonal decor ---------- */
+.lanterns {
+  position: absolute;
+  inset-inline: 0;
+  top: 0;   /* hang from the top of the hero */
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  padding-inline: var(--gutter);
+  pointer-events: none;
+}
+.lanterns__spacer { flex: 1; }
+.lantern {
+  width: var(--lantern-w);
+  height: auto;
+  color: var(--color-season-gold);
+  transform-origin: 50% 0;
+  animation: lantern-sway var(--sway-duration) ease-in-out infinite alternate;
+}
+.lantern--short { margin-top: calc(-1 * var(--space-6)); animation-delay: calc(var(--sway-duration) / -2); }
+.lantern path { fill: none; stroke: currentColor; stroke-width: var(--icon-stroke); }
+.lantern .lantern__body { fill: var(--color-season-glow); }
+.lantern .lantern__cap { fill: currentColor; }
+@keyframes lantern-sway { from { transform: rotate(calc(-1 * var(--sway-angle))); } to { transform: rotate(var(--sway-angle)); } }
+.lantern--short:nth-child(2),
+.lantern--short:nth-child(4) { display: none; }
+@media (min-width: 768px) {
+  .lantern--short:nth-child(2),
+  .lantern--short:nth-child(4) { display: block; }
+}
+
+/* ---------- Photos load over their own colours ----------
+   Each shipped photo carries its average colour (tones.js → LP.imgAttrs), so the space
+   it fills shows that colour instead of a grey box until it arrives. */
+img[style*="--tone"] { background-color: var(--tone); }
+
+/* ---------- Page to page ----------
+   Pages cross-fade instead of flashing white. A photo tapped in a grid grows into the
+   product page's first photo, and shrinks back into its card on the way back (ui.js). */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+}
+.gallery__track .gallery__photo:first-child img { view-transition-name: product-photo; }
+::view-transition-group(product-photo) { animation-duration: var(--duration-slow); animation-timing-function: var(--ease); }
+::view-transition-old(product-photo),
+::view-transition-new(product-photo) { block-size: 100%; object-fit: cover; }
+/* The same cross-fade softens changes within a page (LP.swap in store.js). There the first photo
+   fades with the rest of the page instead of travelling on its own. */
+.is-swapping .gallery__track .gallery__photo:first-child img { view-transition-name: none; }
+
+/* ---------- Reduced motion: keep everything still ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .lantern { animation: none; }
+}

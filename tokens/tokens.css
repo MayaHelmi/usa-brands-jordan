@@ -1,0 +1,289 @@
+/* =========================================================
+   USA Brands by Walaa — design tokens (soft blush beauty)
+   Every color, size, space and font used by the site lives here.
+   Change a value once and it updates everywhere.
+   ========================================================= */
+
+:root {
+  /* ---------- Color ----------
+     The Mimélle palette: white and blush surfaces (60), rose for type, buttons and the brand (30),
+     rose gold as a small accent only (10). */
+  --color-ink: #2B1A1D;              /* headings (16:1 on white) */
+  --color-text: #4D393C;             /* body text (10:1 on white) */
+  --color-text-secondary: #5E4B4E;   /* meta text (8.1:1 on white, 6.5:1 on the darkest blush) */
+  --color-text-hint: #6B585B;        /* placeholders, helper text (6.6:1 on white, 5.3:1 on the darkest blush) */
+  --color-on-ink: #FFF7F5;           /* text on rose and dark fills */
+  --color-on-ink-soft: rgba(255, 247, 245, 0.82);
+
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #FDF8F7;      /* blush bands (page heads, sections) */
+  --color-surface-muted: #F9EEEC;    /* blush panels, chips */
+  --color-surface-sunken: #F2E3E0;   /* image placeholders */
+  --color-border: rgba(142, 75, 82, 0.12);
+  --color-border-strong: rgba(142, 75, 82, 0.28);
+
+  --color-accent: #8E4B52;           /* rose: buttons, links, the brand (6.9:1 on white) */
+  --color-accent-strong: #763B42;    /* pressed / hover */
+  --color-accent-soft: #F9EEEC;
+  --color-accent-text: #7A3F46;      /* rose text on blush */
+  --color-gold: #C9907F;             /* rose gold: underlines and small accents */
+  --color-gold-soft: #E3ACA4;
+  --color-preorder: #7A4B00;         /* pre-order labels (6.2:1 on its soft tint) */
+  --color-preorder-soft: #FBEFD9;
+  --color-success: #1E6B47;
+  --color-success-soft: #E5F1EA;
+  --color-danger: #A1261F;
+  --color-danger-soft: #F8E6E4;
+  --color-sale: #B3261E;             /* sale badge and sale price (6.0:1 on white) */
+  --color-warning: #8A5300;          /* new orders (5.6:1 on its soft tint) */
+  --color-warning-soft: #FBF0DC;
+  --color-overlay: rgba(74, 35, 40, 0.45);
+  --color-viewer: rgba(20, 12, 14, 0.96);   /* behind full-size photos in the admin */
+
+  /* Glass header */
+  --color-glass: rgba(255, 255, 255, 0.66);
+  --color-glass-solid: rgba(255, 255, 255, 0.88);   /* once the page has scrolled */
+  --color-glass-edge: rgba(255, 255, 255, 0.6);
+  --glass: blur(18px) saturate(150%);
+
+  /* Home hero: flat blush, deep rose headline */
+  --color-hero-bg: #F6E1DD;
+  --color-hero-text: #6E343B;        /* 7.6:1 on the hero blush */
+  --color-hero-lead: #4A2328;        /* 10.7:1 on the hero blush */
+
+  /* ---------- Typography ---------- */
+  /* Montserrat for text, Merriweather for headings, the logo's own serif for the logo.
+     Neither has Arabic letters, so Arabic falls through to IBM Plex Sans Arabic. */
+  --font-body: "Montserrat", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-display: "Merriweather", "IBM Plex Sans Arabic", Georgia, serif;
+  --font-wordmark: "Cormorant Garamond", Georgia, "Times New Roman", serif;   /* logo only, like the serif in her logo */
+
+  /* Type scale built on the golden ratio (φ ≈ 1.618).
+     Each size is the one below it × √φ (1.272), so every
+     second step is exactly × φ:  16 → 20.4 → 25.9 → 32.9 → 41.9 → 53.3 → 67.8 */
+  --type-base: 16px;
+  --type-ratio: 1.618;     /* φ */
+  --type-step: 1.272;      /* √φ, a half step */
+  --type-min: 12px;        /* legibility floor for the smallest labels */
+
+  --size-down-2: max(var(--type-min), calc(var(--type-base) / var(--type-ratio)));  /* 12 (floor) */
+  --size-down-1: calc(var(--type-base) / var(--type-step));                         /* 12.6 */
+  --size-0: var(--type-base);                                                        /* 16 */
+  --size-1: calc(var(--type-base) * var(--type-step));                               /* 20.4 */
+  --size-2: calc(var(--type-base) * var(--type-ratio));                              /* 25.9 */
+  --size-3: calc(var(--type-base) * var(--type-ratio) * var(--type-step));           /* 32.9 */
+  --size-4: calc(var(--type-base) * var(--type-ratio) * var(--type-ratio));          /* 41.9 */
+  --size-5: calc(var(--size-4) * var(--type-step));                                  /* 53.3 */
+  --size-6: calc(var(--size-4) * var(--type-ratio));                                 /* 67.8 */
+
+  /* Roles (phones): headings sit one half step lower on small screens */
+  --text-2xs: 10px;                 /* small labels: the brand on product cards */
+  --text-xs: var(--size-down-2);
+  --text-sm: var(--size-down-1);
+  --text-md: var(--size-0);
+  --text-lg: var(--size-1);
+  --text-xl: var(--size-2);
+  --text-2xl: var(--size-2);
+  --text-3xl: var(--size-3);
+  --text-display: var(--size-4);
+  --text-hero: clamp(var(--size-4), 7vw, var(--size-6));
+  --text-wordmark: var(--size-1);
+
+  --weight-light: 300;      /* large headings */
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  --leading-none: 1;
+  --leading-tight: 1.1;
+  --leading-heading: 1.25;
+  --leading-snug: 1.4;
+  --leading-normal: var(--type-ratio);   /* body line height = φ */
+
+  /* Letter-spacing is for Latin only — it breaks Arabic letter joins */
+  --tracking-wide: 0.14em;
+  --tracking-display: -0.02em;   /* large headings */
+  --tracking-wordmark: 0.03em;
+  --tracking-wordmark-sub: 0.18em;
+
+  /* ---------- Space ----------
+     Small steps stay on the standard 4px grid (buttons, icons, tap sizes).
+     From there up, spacing follows the same golden scale as the text —
+     16 × φ, with a half step (× √φ) at 33:   26 → 33 → 42 → 68 → 110 → 178 */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: calc(var(--type-base) * var(--type-ratio));    /* 25.9  = 16φ  */
+  --space-6: calc(var(--space-5) * var(--type-step));       /* 32.9  = 16φ√φ */
+  --space-7: calc(var(--space-5) * var(--type-ratio));      /* 41.9  = 16φ² */
+  --space-8: calc(var(--space-7) * var(--type-ratio));      /* 67.8  = 16φ³ */
+  --space-9: calc(var(--space-8) * var(--type-ratio));      /* 109.7 = 16φ⁴ */
+  --section-y: var(--space-8);
+
+  /* ---------- Safe area (iPhone notch, home bar, landscape edges) ---------- */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+
+  /* ---------- Shape ---------- */
+  --radius-sm: 6px;           /* inputs, small tags */
+  --radius-md: 10px;          /* cards, panels */
+  --radius-lg: 16px;          /* hero photos, the glass header */
+  --radius-pill: 999px;       /* buttons, chips */
+  --border-hairline: 1px solid var(--color-border);
+
+  /* ---------- Layout ---------- */
+  --container: 1360px;
+  --container-narrow: 760px;
+  --gutter: calc(var(--type-base) * var(--type-step));   /* 20.4 = 16√φ */
+  --header-h: 60px;
+  --header-gap: 10px;                 /* the glass bar floats this far from the screen edges */
+  --container-wide: 1536px;
+  --touch: 44px;
+  --logo-size: 36px;                  /* her round logo beside the wordmark */
+  --picker-logo: 240px;               /* her logo at the top of the language popup */
+  --icon-size: 22px;
+  --icon-logo-inset: 2px;
+  --icon-stroke: 1.5;
+  --focus-width: 2px;
+  --underline-offset: 5px;
+  --select-arrow: 12px;
+  /* The select's chevron (drawn in --color-ink) */
+  --icon-select: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232B1A1D' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  --badge-size: 18px;
+  --thumb-w: 76px;
+  --order-thumb: 64px;      /* item photo on the order page and admin */
+  --switch-w: 40px;         /* on/off toggles in the admin */
+  --switch-h: 24px;
+  --admin-photo-w: 104px;   /* photo tiles in the admin product editor (three fit across a phone) */
+  --admin-stock-w: 232px;       /* the availability column of the admin product list (fits "In stock (not counted)") */
+  --admin-visibility-w: 156px;  /* the "shown in the store" column of the admin product list */
+  --admin-viewer-thumb: 56px;  /* the strip under the full-size photo viewer */
+  --admin-shade-thumb: 40px;  /* shade photos in the opened shade list */
+  --toast-w: 420px;
+  --modal-w: 560px;
+  --drawer-w: 340px;
+  --measure: 38ch;
+  --measure-wide: 62ch;
+  --measure-statement: 22ch;
+  --measure-hero: 34rem;            /* the hero text column */
+  --about-stagger: var(--space-7);  /* how much lower the outer About photos sit */
+  --buybox-w: 440px;
+  --filter-w: 260px;
+  --filter-list-h: 320px;            /* the brand list scrolls inside the filter panel */
+  --search-w: 280px;
+  --swatch-inset: 9px;              /* shade swatches: the colour sits this far inside the 44px tap area */
+  --swatch-ring: 1.5px;
+  --cat-h: 96px;                    /* category cards on the home page */
+  --cat-icon: 30px;
+  --cat-icon-stroke: 1.25;
+
+  /* Product photos are square, shot on white */
+  --image-ratio: 1 / 1;
+  --image-ratio-pdp-mobile: 1 / 1;
+  --card-icon: 22px;                 /* the bag icon on product cards, about the price's height */
+  --card-height: 1.5;                /* product cards: the whole card is 1.5× taller than wide */
+
+  /* Two-column sections split on the golden ratio: 61.8% / 38.2% */
+  --split-golden: minmax(0, 1.618fr) minmax(0, 1fr);
+  --split-golden-rev: minmax(0, 1fr) minmax(0, 1.618fr);
+
+  /* Product grids: the gap between rows is the gap between columns × φ */
+  --grid-cols: 2;
+  --grid-gap-x: var(--space-4);
+  --grid-gap-y: calc(var(--grid-gap-x) * var(--type-ratio));
+
+  /* ---------- Elevation ---------- */
+  --shadow-sheet: 0 -8px 24px rgba(42, 28, 32, 0.10);
+  --shadow-pop: 0 16px 40px rgba(42, 28, 32, 0.16);
+  --shadow-card: 0 8px 24px rgba(42, 28, 32, 0.07);
+  --shadow-glass: inset 0 1px 0 rgba(255, 255, 255, 0.75), 0 8px 28px rgba(74, 35, 40, 0.14);
+  --shadow-raised: 0 10px 24px rgba(142, 75, 82, 0.22);
+  --shadow-focus: 0 0 0 3px rgba(201, 144, 127, 0.35);
+
+  /* ---------- Motion ---------- */
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --duration-fast: 150ms;
+  --duration: 240ms;          /* UI responses stay under 300ms */
+  --duration-slow: 500ms;     /* larger, decorative moves (photos, collections) */
+  /* Panels that slide onto the screen (size help, bag, menu) glide in rather than pop */
+  --ease-sheet: cubic-bezier(0.3, 0.1, 0.2, 1);   /* a gentle start and a long, soft landing */
+  --duration-sheet: 420ms;
+  --duration-sheet-out: 300ms;                    /* leaving is a little quicker */
+  --press-scale: 0.97;        /* buttons give a little when pressed */
+
+  /* ---------- Effects ---------- */
+  --color-season-gold: #D9B77E;
+  --color-season-glow: rgba(217, 183, 126, 0.22);
+  --reveal-duration: 700ms;
+  --reveal-shift: 24px;
+  --skeleton-duration: 900ms;   /* loading blocks breathe slowly */
+  --skeleton-dim: 0.45;
+  --skeleton-short: 38%;
+  --skeleton-long: 62%;
+  --skeleton-block: 144px;
+  --lantern-w: 34px;
+  /* Bag drawer */
+  --cart-w: 440px;
+  --picker-w: 440px;
+  --ring-offset: 2px;
+  --hairline-w: 1px;
+  --scale-bump: 1.6;
+  --line-w: 2px;
+  --sway-duration: 4s;
+  --sway-angle: 3deg;
+
+  /* ---------- Layers ---------- */
+  --z-header: 50;
+  --z-sheet: 70;
+  --z-toast: 90;
+}
+
+/* Arabic: no letter-spacing (it breaks the letter joins) */
+:root[lang="ar"] {
+  --tracking-wide: 0em;      /* with a unit: these are added to lengths in calc() */
+  --tracking-display: 0em;
+  --measure-wide: 54ch;   /* Arabic letters are narrower than the "0" that ch measures, so lines ran long */
+}
+
+/* ---------- Responsive token overrides ---------- */
+@media (min-width: 768px) {
+  :root {
+    --gutter: var(--space-6);                               /* 32.9 */
+        --grid-cols: 3;
+    --grid-gap-x: var(--space-5);
+    --section-y: var(--space-9);
+    --text-2xl: var(--size-3);
+    --text-3xl: var(--size-4);
+    --text-display: var(--size-5);
+  }
+}
+
+@media (min-width: 1100px) {
+  :root {
+    --gutter: calc(var(--space-7) * var(--type-step));     /* 53.3 = 16φ²√φ */
+    --header-h: 80px;
+    --text-wordmark: var(--size-2);
+    --logo-size: 44px;
+    --text-3xl: var(--size-5);
+    --text-display: var(--size-6);
+        }
+}
+
+@media (min-width: 1400px) {
+  :root {
+    --grid-cols: 4;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration: 0ms;
+    --duration-slow: 0ms;
+    --duration-sheet: 0ms;
+    --duration-sheet-out: 0ms;
+  }
+}
