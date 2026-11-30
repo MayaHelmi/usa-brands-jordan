@@ -315,19 +315,19 @@ LP.products = [
     desc: { ar: "شنطة توت صغيرة من مايكل كورس بنقشة MK وسحاب من فوق وتعليقة MK، بتنلبس عالإيد أو كروس.", en: "A small Michael Kors logo-print tote with a top zip and MK charm, carried by hand or crossbody." }
   },
   {
-    id: "michael-kors-tri-fold-wallet-burgundy", brand: "michael-kors", category: "wallets", badges: ["new"], stock: "ready",
+    id: "michael-kors-tri-fold-wallet-burgundy", brand: "michael-kors", category: "wallets", badges: ["new"], stock: "ready", hidden: true,
     price: 65, images: 1, post: "", added: "2026-11-30",
     name: { ar: "Tri-Fold Wallet (Burgundy)", en: "Tri-Fold Wallet (Burgundy)" },
     desc: { ar: "محفظة من مايكل كورس بلون خمري، بقلبة وكبسة MK.", en: "A Michael Kors tri-fold wallet in burgundy, with a flap and MK snap." }
   },
   {
-    id: "calvin-klein-flap-shoulder-bag-black", brand: "calvin-klein", category: "bags", badges: ["new"], stock: "ready",
+    id: "calvin-klein-flap-shoulder-bag-black", brand: "calvin-klein", category: "bags", badges: ["new"], stock: "ready", hidden: true,
     images: 2, post: "", added: "2026-11-30",
     name: { ar: "Flap Shoulder Bag (Black)", en: "Flap Shoulder Bag (Black)" },
     desc: { ar: "شنطة كتف من كالفن كلاين بقلبة، جلد محبب لون أسود.", en: "A black pebbled Calvin Klein shoulder bag with a flap." }
   },
   {
-    id: "tommy-hilfiger-lace-up-sneakers-cream", brand: "tommy-hilfiger", category: "shoes", badges: ["new"], stock: "ready",
+    id: "tommy-hilfiger-lace-up-sneakers-cream", brand: "tommy-hilfiger", category: "shoes", badges: ["new"], stock: "ready", hidden: true,
     images: 1, post: "", added: "2026-11-30",
     name: { ar: "Lace-Up Sneakers (Cream)", en: "Lace-Up Sneakers (Cream)" },
     desc: { ar: "سنيكرز من تومي هيلفيغر بشعار H، لون كريمي.", en: "Tommy Hilfiger lace-up sneakers with the H logo, in cream." }
@@ -2759,7 +2759,7 @@ LP.products = [
     desc: { ar: "Quencher ProTour Tumbler 40 oz الأصلية من Stanley، بتحافظ على المشروب بارد لساعات. أصلية ١٠٠٪ وجايبينها من أمريكا.", en: "The original Stanley Quencher ProTour Tumbler 40 oz, keeps drinks cold for hours. 100% authentic, brought from the US." }
   },
   {
-    id: "calvin-klein-logo-slides-pink", brand: "calvin-klein", category: "shoes", badges: [], stock: "preorder",
+    id: "calvin-klein-logo-slides-pink", brand: "calvin-klein", category: "shoes", badges: [], stock: "preorder", hidden: true,
     images: 2, post: "", added: "2026-02-23",
     name: { ar: "Logo Slides (Pink)", en: "Logo Slides (Pink)" },
     desc: { ar: "شبشب سلايد أصلي من Calvin Klein، مريح للبيت والبحر والطلعات. جايبينه من أمريكا مع التاغ.", en: "Authentic Calvin Klein slides, comfy for home, the beach and quick outings. Brought from the US with tags." }
@@ -3292,7 +3292,7 @@ LP.products = [
     desc: { ar: "محفظة نسائية أصلية من Guess، حجمها عملي وفيها مكان للكروت والمصاري. جايبينها من أمريكا مع التاغ.", en: "An authentic Guess women's wallet with room for cards and cash. Brought from the US with tags." }
   },
   {
-    id: "coach-signature-wristlet-pouch", brand: "coach", category: "wallets", badges: [], stock: "preorder",
+    id: "coach-signature-wristlet-pouch", brand: "coach", category: "wallets", badges: [], stock: "preorder", hidden: true,
     price: 60, images: 4, post: "", added: "2025-10-11",
     name: { ar: "Corner Zip Wristlet in Signature Canvas with Stripe", en: "Corner Zip Wristlet in Signature Canvas with Stripe" },
     desc: { ar: "محفظة نسائية أصلية من Coach، حجمها عملي وفيها مكان للكروت والمصاري. جايبينها من أمريكا مع التاغ.", en: "An authentic Coach women's wallet with room for cards and cash. Brought from the US with tags." }
@@ -3342,7 +3342,7 @@ LP.products = [
     desc: { ar: "محفظة نسائية أصلية من Guess، حجمها عملي وفيها مكان للكروت والمصاري. جايبينها من أمريكا مع التاغ.", en: "An authentic Guess women's wallet with room for cards and cash. Brought from the US with tags." }
   },
   {
-    id: "madden-girl-chain-card-holder", brand: "madden-girl", category: "wallets", badges: [], stock: "preorder",
+    id: "madden-girl-chain-card-holder", brand: "madden-girl", category: "wallets", badges: [], stock: "preorder", hidden: true,
     price: 15, images: 6, post: "", added: "2025-10-11",
     name: { ar: "Chain Card Holder", en: "Chain Card Holder" },
     desc: { ar: "محفظة نسائية أصلية من Madden Girl، حجمها عملي وفيها مكان للكروت والمصاري. جايبينها من أمريكا مع التاغ.", en: "An authentic Madden Girl women's wallet with room for cards and cash. Brought from the US with tags." }
@@ -3434,7 +3434,7 @@ LP.products = [
     desc: { ar: "شنتة كلتش ناعمة مع سلسلة طويلة، أصلية من Guess وجايبينها من أمريكا مع التاغ.", en: "A sleek clutch with a long chain strap. Authentic Guess, brought from the US with tags." }
   },
   {
-    id: "stanley-straw-cover-charm", brand: "stanley", category: "home", badges: [], stock: "preorder",
+    id: "stanley-straw-cover-charm", brand: "stanley", category: "home", badges: [], stock: "preorder", hidden: true,
     price: 3, images: 2, post: "", added: "2024-08-12",
     name: { ar: "Straw Cover Charm", en: "Straw Cover Charm" },
     desc: { ar: "غطاء ستراو بأشكال ملوّنة لكاسات ستانلي، بيحمي الستراو وبيعطي الكاسة لمسة حلوة.", en: "A colourful straw cover for Stanley tumblers that keeps the straw clean and adds a cute touch." }
