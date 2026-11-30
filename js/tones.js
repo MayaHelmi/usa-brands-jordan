@@ -10,6 +10,23 @@
    ========================================================= */
 window.LP = window.LP || {};
 LP.tones = {
+  "adidas-womens-court-sneakers-white-1": "94918c.c08bf5bd",
+  "adidas-womens-3-stripes-track-jacket-1": "7d7c83.64ce8c93",
+  "guess-tote-bag-cognac-1": "776454.072fc132",
+  "beaded-beach-shoulder-bag-1": "ccc9c8.be360f27",
+  "michael-kors-jet-set-large-east-west-crossbody-burgundy-1": "d9c7c8.ffe1ca28",
+  "michael-kors-jet-set-travel-medium-logo-crossbody-s3": "b7b7b6.8ef6d5e6",
+  "michael-kors-jet-set-travel-medium-logo-crossbody-s2": "beb7b3.7bfda372",
+  "michael-kors-jet-set-travel-medium-logo-crossbody-s1": "e6e0da.ac41b8b5",
+  "michael-kors-jet-set-travel-medium-logo-crossbody-4": "f6f4f3.ce76cfa3",
+  "michael-kors-jet-set-travel-medium-logo-crossbody-3": "eae5e0.1fc18396",
+  "michael-kors-jet-set-travel-medium-logo-crossbody-2": "e5e1db.95c44894",
+  "michael-kors-jet-set-travel-medium-logo-crossbody-1": "e6e0da.ac41b8b5",
+  "michael-kors-jet-set-travel-extra-small-saffiano-tote-luggage-4": "f1ebe8.bae84ba1",
+  "michael-kors-jet-set-travel-extra-small-saffiano-tote-luggage-3": "e4d7d3.baf68074",
+  "michael-kors-jet-set-travel-extra-small-saffiano-tote-luggage-2": "e1d6d1.54fac120",
+  "michael-kors-jet-set-travel-extra-small-saffiano-tote-luggage-1": "e2d4cf.b06388e0",
+  "lucky-brand-mens-bracelet-set-8": "867979.c9b70d07",
   "sephora-beauty-insider-bag-charm-set-1": "8a8785.8edebd8d",
   "guess-shoulder-bag-orange-1": "816b70.c7df3ac9",
   "inc-metal-chain-belt-4": "282423.4cdc2f84",

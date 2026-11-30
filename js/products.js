@@ -271,6 +271,50 @@ LP.brandAliases = {
 
 LP.products = [
   {
+    id: "michael-kors-jet-set-travel-extra-small-saffiano-tote-luggage", brand: "michael-kors", category: "bags", badges: ["new"], stock: "ready",
+    images: 4, post: "", added: "2026-12-01",
+    name: { ar: "Jet Set Travel Extra-Small Saffiano Leather Top-Zip Tote Bag (Luggage)", en: "Jet Set Travel Extra-Small Saffiano Leather Top-Zip Tote Bag (Luggage)" },
+    desc: { ar: "شنتة توت صغيرة من مايكل كورس جلد سافيانو بلون كاميل، بسحّاب من فوق وتعليقة MK وحزام كروس.", en: "A small Michael Kors Saffiano leather tote in luggage brown, with a top zip, MK charm and crossbody strap." }
+  },
+  {
+    id: "michael-kors-jet-set-travel-medium-logo-crossbody", brand: "michael-kors", category: "bags", badges: ["new"], stock: "ready",
+    images: 4, post: "", added: "2026-12-01",
+    shades: [{ name: "Vanilla", color: "#D9CDBF" }, { name: "Brown", color: "#5B4334" }, { name: "Black", color: "#2A2726" }],
+    shadesReady: ["Vanilla", "Brown", "Black"],
+    name: { ar: "Jet Set Travel Medium Logo Crossbody Bag", en: "Jet Set Travel Medium Logo Crossbody Bag" },
+    desc: { ar: "شنتة كروس طولية من مايكل كورس بمونوغرام MK، فيها جيبة أمامية بسحّاب وحزام بسلسلة.", en: "A tall Michael Kors logo crossbody with a front zip pocket and a chain-trimmed strap." }
+  },
+  {
+    id: "michael-kors-jet-set-large-east-west-crossbody-burgundy", brand: "michael-kors", category: "bags", badges: ["new"], stock: "ready",
+    images: 1, post: "", added: "2026-12-01",
+    name: { ar: "Jet Set Large East West Crossbody Bag (Burgundy)", en: "Jet Set Large East West Crossbody Bag (Burgundy)" },
+    desc: { ar: "شنتة كروس من مايكل كورس جلد بلون خمري، بحزام بسلسلة ذهبية.", en: "A burgundy leather Michael Kors crossbody with a gold chain strap." }
+  },
+  {
+    id: "beaded-beach-shoulder-bag", brand: "unknown", category: "bags", badges: ["new"], stock: "ready", hidden: true,
+    price: 65, images: 1, post: "", added: "2026-12-01",
+    name: { ar: "Beaded Beach Shoulder Bag", en: "Beaded Beach Shoulder Bag" },
+    desc: { ar: "شنتة كتف مطرّزة بالخرز برسمة شمسيات وبحر، وحزامها نعناعي.", en: "A beaded shoulder bag with a beach-umbrella scene and a mint strap." }
+  },
+  {
+    id: "guess-tote-bag-cognac", brand: "guess", category: "bags", badges: ["new"], stock: "ready", hidden: true,
+    price: 72, images: 1, post: "", added: "2026-12-01",
+    name: { ar: "Tote Bag (Cognac)", en: "Tote Bag (Cognac)" },
+    desc: { ar: "شنتة توت من Guess بلون كونياك بسحّاب وجيبة أمامية.", en: "A cognac Guess tote with a top zip and a front pocket." }
+  },
+  {
+    id: "adidas-womens-3-stripes-track-jacket", brand: "adidas", category: "clothing", badges: ["new"], stock: "ready", hidden: true,
+    images: 1, post: "", added: "2026-12-01",
+    name: { ar: "Women's 3-Stripes Track Jacket (Navy)", en: "Women's 3-Stripes Track Jacket (Navy)" },
+    desc: { ar: "جاكيت رياضي نسائي من أديداس كحلي بالخطوط الثلاثة البيضاء.", en: "A navy adidas women's track jacket with the white 3-Stripes." }
+  },
+  {
+    id: "adidas-womens-court-sneakers-white", brand: "adidas", category: "shoes", badges: ["new"], stock: "ready", hidden: true,
+    price: 49, images: 1, post: "", added: "2026-12-01",
+    name: { ar: "Women's Court Sneakers (White)", en: "Women's Court Sneakers (White)" },
+    desc: { ar: "سنيكرز نسائي أبيض من أديداس.", en: "White adidas women's sneakers." }
+  },
+  {
     id: "guess-shoulder-bag-orange", brand: "guess", category: "bags", badges: ["new"], stock: "ready", hidden: true,
     price: 62, wasPrice: 80, images: 1, post: "", added: "2026-12-01",
     name: { ar: "Shoulder Bag (Orange)", en: "Shoulder Bag (Orange)" },
@@ -1169,8 +1213,8 @@ LP.products = [
     desc: { ar: "باليت ظلال مات من باتريك تا، 12 لون من الفاتح للغامق.", en: "A Patrick Ta matte eyeshadow palette with 12 shades from light to deep." }
   },
   {
-    id: "lucky-brand-mens-bracelet-set", brand: "lucky-brand", category: "men", badges: ["new", "set"], stock: "preorder",
-    images: 7, post: "", added: "2026-11-26",
+    id: "lucky-brand-mens-bracelet-set", brand: "lucky-brand", category: "men", badges: ["new", "set"], stock: "ready",
+    price: 40, images: 8, post: "", added: "2026-11-26",
     name: { ar: "Stretch Bead & Magnetic Cord Bracelet Set – 2 Piece", en: "Stretch Bead & Magnetic Cord Bracelet Set – 2 Piece" },
     desc: { ar: "سيت أساور رجالي من لاكي براند: أسوارة خرز مطاطية وأسوارة جلد مجدول بقفل مغناطيسي.", en: "A Lucky Brand men's set: a stretch bead bracelet and a braided cord bracelet with a magnetic clasp." }
   },
