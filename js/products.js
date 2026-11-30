@@ -271,6 +271,18 @@ LP.brandAliases = {
 
 LP.products = [
   {
+    id: "guess-shoulder-bag-orange", brand: "guess", category: "bags", badges: ["new"], stock: "ready", hidden: true,
+    price: 62, wasPrice: 80, images: 1, post: "", added: "2026-12-01",
+    name: { ar: "Shoulder Bag (Orange)", en: "Shoulder Bag (Orange)" },
+    desc: { ar: "شنتة كتف من Guess برتقالية بقفل G وحزام سلسلة.", en: "An orange Guess shoulder bag with a G clasp and a chain strap." }
+  },
+  {
+    id: "sephora-beauty-insider-bag-charm-set", brand: "sephora", category: "accessories", badges: ["new"], stock: "ready", hidden: true,
+    price: 18, images: 1, post: "", added: "2026-12-01",
+    name: { ar: "Beauty Insider Bag Charm Set (2 Pieces)", en: "Beauty Insider Bag Charm Set (2 Pieces)" },
+    desc: { ar: "قطعتين تعليقة شنتة من سيفورا: شنتة صغيرة سوداء وشفايف حمرا.", en: "Two Sephora bag charms: a mini black bag and red lips." }
+  },
+  {
     id: "huda-beauty-baby-bake-mini-loose-powder", brand: "huda-beauty", category: "face", badges: ["new"], stock: "ready",
     images: 3, post: "", added: "2026-12-01",
     shades: [{ name: "Sugar Cookie", color: "#967C79" }, { name: "Cherry Blossom", color: "#A58482" }, { name: "Banana Bread", color: "#B19782" }, { name: "Kunafa", color: "#AB8867" }],
@@ -286,7 +298,7 @@ LP.products = [
   },
   {
     id: "michael-kors-jet-set-travel-medium-logo-dome-crossbody-vanilla", brand: "michael-kors", category: "bags", badges: ["new"], stock: "ready",
-    images: 4, post: "", added: "2026-12-01",
+    price: 85, images: 4, post: "", added: "2026-12-01",
     name: { ar: "Jet Set Travel Medium Logo Dome Crossbody Bag (Vanilla)", en: "Jet Set Travel Medium Logo Dome Crossbody Bag (Vanilla)" },
     desc: { ar: "شنتة كروس من مايكل كورس بلون فانيلا بمونوغرام MK وجيبة أمامية مايلة.", en: "A vanilla Michael Kors logo crossbody with a slanted front pocket." }
   },
@@ -300,7 +312,7 @@ LP.products = [
   },
   {
     id: "guess-quilted-half-moon-shoulder-bag-black", brand: "guess", category: "bags", badges: ["new"], stock: "ready", hidden: true,
-    images: 1, post: "", added: "2026-12-01",
+    price: 59, wasPrice: 75, images: 1, post: "", added: "2026-12-01",
     name: { ar: "Quilted Flap Shoulder Bag (Black)", en: "Quilted Flap Shoulder Bag (Black)" },
     desc: { ar: "شنتة كتف من Guess سوداء مبطّنة بقلبة.", en: "A black quilted Guess shoulder bag with a flap." }
   },
@@ -362,7 +374,7 @@ LP.products = [
   },
   {
     id: "calvin-klein-flap-shoulder-bag-black", brand: "calvin-klein", category: "bags", badges: ["new"], stock: "ready", hidden: true,
-    images: 2, post: "", added: "2026-11-30",
+    price: 72, images: 2, post: "", added: "2026-11-30",
     name: { ar: "Flap Shoulder Bag (Black)", en: "Flap Shoulder Bag (Black)" },
     desc: { ar: "شنطة كتف من كالفن كلاين بقلبة، جلد محبب لون أسود.", en: "A black pebbled Calvin Klein shoulder bag with a flap." }
   },
@@ -456,7 +468,7 @@ LP.products = [
   },
   {
     id: "calvin-klein-crossbody-bag-with-monogram-pouch-mauve", brand: "calvin-klein", category: "bags", badges: ["new"], stock: "ready",
-    images: 7, post: "", added: "2026-11-30",
+    price: 75, wasPrice: 85, images: 7, post: "", added: "2026-11-30",
     name: { ar: "Zulle Top Zipper Camera Bag (Thistle)", en: "Zulle Top Zipper Camera Bag (Thistle)" },
     desc: { ar: "شنتة كاميرا Zulle من كالفن كلاين بسحاب من فوق، ومعها جزدان صغير بشعار CK. أصلية وجايبينها من أمريكا.", en: "The Calvin Klein Zulle top-zip camera bag with a small CK signature hang-off pouch. Authentic, brought from the US." }
   },
@@ -947,8 +959,8 @@ LP.products = [
     desc: { ar: "شنتة Mollie توت 25 من كوتش، جلد أسود مع حزامين كتف.", en: "The Coach Mollie Tote 25 in black leather with two shoulder straps." }
   },
   {
-    id: "adidas-kids-tricot-track-suit-black", brand: "adidas", category: "clothing", badges: ["new"], stock: "preorder",
-    images: 5, post: "", added: "2026-11-27",
+    id: "adidas-kids-tricot-track-suit-black", brand: "adidas", category: "clothing", badges: ["new"], stock: "ready",
+    price: 40, images: 5, post: "", added: "2026-11-27",
     name: { ar: "Girls' Event Tricot Jacket & Joggers Set (Black & Pink)", en: "Girls' Event Tricot Jacket & Joggers Set (Black & Pink)" },
     desc: { ar: "ترينغ أديداس Event Tricot للبنات: جاكيت وبنطلون جوغر أسود بالخطوط الزهرية.", en: "An adidas Event Tricot set for girls: a black jacket and joggers with pink stripes." }
   },
@@ -1287,8 +1299,8 @@ LP.products = [
     desc: { ar: "بودي ميست Vanilla Cashmere من ايوس.", en: "eos Vanilla Cashmere body mist." }
   },
   {
-    id: "michael-kors-jet-set-travel-tote-light-cream", brand: "michael-kors", category: "bags", badges: ["new"], stock: "preorder",
-    images: 5, post: "", added: "2026-11-26",
+    id: "michael-kors-jet-set-travel-tote-light-cream", brand: "michael-kors", category: "bags", badges: ["new"], stock: "ready",
+    price: 88, images: 5, post: "", added: "2026-11-26",
     name: { ar: "Jet Set Travel Tote (Light Cream)", en: "Jet Set Travel Tote (Light Cream)" },
     desc: { ar: "شنتة Jet Set Travel من مايكل كورس بلون كريمي فاتح، بيدين وستراب للكتف.", en: "The Michael Kors Jet Set Travel tote in light cream, with top handles and a shoulder strap." }
   },
@@ -1732,7 +1744,7 @@ LP.products = [
   },
   {
     id: "dkny-clear-crossbody-bag-with-pouch-yellow", brand: "dkny", category: "bags", badges: [], stock: "ready",
-    price: 80, images: 8, post: "", added: "2026-11-13",
+    price: 75, wasPrice: 95, images: 8, post: "", added: "2026-11-13",
     name: { ar: "Hadlee Tote Bag with Pouch (Yellow)", en: "Hadlee Tote Bag with Pouch (Yellow)" },
     desc: { ar: "شنتة كروس عملية بتنلبس كروس أو على الكتف، أصلية من DKNY وجايبينها من أمريكا مع التاغ.", en: "A practical crossbody you can wear across the body or on the shoulder. Authentic DKNY, brought from the US with tags." }
   },
@@ -2302,8 +2314,8 @@ LP.products = [
     desc: { ar: "محفظة أصلية من Guess، حجمها عملي وفيها مكان للكروت والمصاري. جايبينها من أمريكا مع التاغ.", en: "An authentic Guess wallet with room for cards and cash. Brought from the US with tags." }
   },
   {
-    id: "michael-kors-tote-bag-luggage", brand: "michael-kors", category: "bags", badges: [], stock: "preorder",
-    price: 110, images: 6, post: "", added: "2026-05-06",
+    id: "michael-kors-tote-bag-luggage", brand: "michael-kors", category: "bags", badges: [], stock: "ready",
+    price: 95, wasPrice: 110, images: 6, post: "", added: "2026-05-06",
     name: { ar: "Marilyn Medium Saffiano Leather Tote Bag (Luggage)", en: "Marilyn Medium Saffiano Leather Tote Bag (Luggage)" },
     desc: { ar: "شنتة توت واسعة بتوسع كل أغراضك، أصلية من Michael Kors وجايبينها من أمريكا مع التاغ.", en: "A roomy tote that fits all your everyday essentials. Authentic Michael Kors, brought from the US with tags." }
   },
@@ -2314,8 +2326,8 @@ LP.products = [
     desc: { ar: "شنتة توت واسعة بتوسع كل أغراضك، أصلية من Guess وجايبينها من أمريكا مع التاغ.", en: "A roomy tote that fits all your everyday essentials. Authentic Guess, brought from the US with tags." }
   },
   {
-    id: "guess-g-hardware-tote-bag-cognac", brand: "guess", category: "bags", badges: [], stock: "preorder",
-    price: 80, images: 5, post: "", added: "2026-05-06",
+    id: "guess-g-hardware-tote-bag-cognac", brand: "guess", category: "bags", badges: [], stock: "ready",
+    price: 65, wasPrice: 85, images: 5, post: "", added: "2026-05-06",
     name: { ar: "G Hardware Tote Bag (Cognac)", en: "G Hardware Tote Bag (Cognac)" },
     desc: { ar: "شنتة توت واسعة بتوسع كل أغراضك، أصلية من Guess وجايبينها من أمريكا مع التاغ.", en: "A roomy tote that fits all your everyday essentials. Authentic Guess, brought from the US with tags." }
   },
@@ -2350,7 +2362,7 @@ LP.products = [
     desc: { ar: "شنتة يد أنيقة مع ستراب للكتف، أصلية من Calvin Klein وجايبينها من أمريكا مع التاغ.", en: "An elegant handbag with a shoulder strap. Authentic Calvin Klein, brought from the US with tags." }
   },
   {
-    id: "michael-kors-marilyn-signature-tote-brown", brand: "michael-kors", category: "bags", badges: [], stock: "preorder",
+    id: "michael-kors-marilyn-signature-tote-brown", brand: "michael-kors", category: "bags", badges: [], stock: "ready",
     price: 100, images: 5, post: "", added: "2026-05-04",
     name: { ar: "Marilyn Medium Signature Logo Tote Bag (Brown)", en: "Marilyn Medium Signature Logo Tote Bag (Brown)" },
     desc: { ar: "شنتة توت واسعة بتوسع كل أغراضك، أصلية من Michael Kors وجايبينها من أمريكا مع التاغ.", en: "A roomy tote that fits all your everyday essentials. Authentic Michael Kors, brought from the US with tags." }
@@ -2623,8 +2635,8 @@ LP.products = [
     desc: { ar: "سنيكرز أصلي من Nike، خفيف ومريح للمشي والرياضة واللبس اليومي. جايبينه من أمريكا مع العلبة.", en: "Authentic Nike sneakers, light and comfortable for walking, workouts and everyday wear. Brought from the US in the box." }
   },
   {
-    id: "inc-metal-chain-belt", brand: "inc", category: "accessories", badges: [], stock: "preorder",
-    price: 35, images: 3, post: "", added: "2026-03-13",
+    id: "inc-metal-chain-belt", brand: "inc", category: "accessories", badges: [], stock: "ready",
+    price: 35, images: 4, post: "", added: "2026-03-13",
     name: { ar: "Metal Chain Belt", en: "Metal Chain Belt" },
     desc: { ar: "حزام نسائي أصلي من INC International Concepts، بيكمّل اللوك ببساطة. جايبينه من أمريكا مع التاغ.", en: "An authentic INC International Concepts women's belt that finishes any outfit. Brought from the US with tags." }
   },
@@ -2678,7 +2690,7 @@ LP.products = [
   },
   {
     id: "guess-g-logo-canvas-tote-bag-white", brand: "guess", category: "bags", badges: [], stock: "ready",
-    price: 85, images: 9, post: "", added: "2026-03-13",
+    price: 79, wasPrice: 85, images: 9, post: "", added: "2026-03-13",
     name: { ar: "G Status Canvas Tote (Off White)", en: "G Status Canvas Tote (Off White)" },
     desc: { ar: "شنتة توت واسعة بتوسع كل أغراضك، أصلية من Guess وجايبينها من أمريكا مع التاغ.", en: "A roomy tote that fits all your everyday essentials. Authentic Guess, brought from the US with tags." }
   },
@@ -2907,8 +2919,8 @@ LP.products = [
     desc: { ar: "شنتة كروس عملية بتنلبس كروس أو على الكتف، أصلية من Michael Kors وجايبينها من أمريكا مع التاغ.", en: "A practical crossbody you can wear across the body or on the shoulder. Authentic Michael Kors, brought from the US with tags." }
   },
   {
-    id: "dkny-mini-tote-bag-burgundy", brand: "dkny", category: "bags", badges: [], stock: "preorder",
-    price: 78, images: 8, post: "", added: "2026-02-04",
+    id: "dkny-mini-tote-bag-burgundy", brand: "dkny", category: "bags", badges: [], stock: "ready",
+    price: 70, wasPrice: 78, images: 8, post: "", added: "2026-02-04",
     name: { ar: "Mini Handle Logo-Debossed Tote Bag (Burgundy)", en: "Mini Handle Logo-Debossed Tote Bag (Burgundy)" },
     desc: { ar: "شنتة توت واسعة بتوسع كل أغراضك، أصلية من DKNY وجايبينها من أمريكا مع التاغ.", en: "A roomy tote that fits all your everyday essentials. Authentic DKNY, brought from the US with tags." }
   },
@@ -2939,7 +2951,7 @@ LP.products = [
   },
   {
     id: "michael-kors-crossbody-handbag", brand: "michael-kors", category: "bags", badges: [], stock: "ready",
-    price: 80, images: 6, post: "", added: "2026-01-25",
+    price: 78, wasPrice: 90, images: 6, post: "", added: "2026-01-25",
     name: { ar: "Jet Set Large Printed Logo Crossbody Bag (Vanilla)", en: "Jet Set Large Printed Logo Crossbody Bag (Vanilla)" },
     desc: { ar: "شنتة كروس عملية بتنلبس كروس أو على الكتف، أصلية من Michael Kors وجايبينها من أمريكا مع التاغ.", en: "A practical crossbody you can wear across the body or on the shoulder. Authentic Michael Kors, brought from the US with tags." }
   },
@@ -2964,8 +2976,8 @@ LP.products = [
     desc: { ar: "هدية رجالية أصلية من Tommy Hilfiger بعلبتها الأصلية، بتزبط كهدية للعيد أو المناسبات.", en: "An authentic Tommy Hilfiger men's piece in its original gift box — an easy gift for Eid or any occasion." }
   },
   {
-    id: "tommy-hilfiger-mens-crossbody-bag", brand: "tommy-hilfiger", category: "men", badges: [], stock: "preorder",
-    price: 60, images: 7, post: "", added: "2026-01-25",
+    id: "tommy-hilfiger-mens-crossbody-bag", brand: "tommy-hilfiger", category: "men", badges: [], stock: "ready",
+    price: 70, images: 7, post: "", added: "2026-01-25",
     name: { ar: "Pebble Grain Logo Crossbody Reporter Bag (Black)", en: "Pebble Grain Logo Crossbody Reporter Bag (Black)" },
     desc: { ar: "هدية رجالية أصلية من Tommy Hilfiger بعلبتها الأصلية، بتزبط كهدية للعيد أو المناسبات.", en: "An authentic Tommy Hilfiger men's piece in its original gift box — an easy gift for Eid or any occasion." }
   },
@@ -2988,8 +3000,8 @@ LP.products = [
     desc: { ar: "هدية رجالية أصلية من Michael Kors بعلبتها الأصلية، بتزبط كهدية للعيد أو المناسبات.", en: "An authentic Michael Kors men's piece in its original gift box — an easy gift for Eid or any occasion." }
   },
   {
-    id: "guess-logo-jacquard-hobo-bag", brand: "guess", category: "bags", badges: [], stock: "preorder",
-    price: 55, images: 8, post: "", added: "2026-01-25",
+    id: "guess-logo-jacquard-hobo-bag", brand: "guess", category: "bags", badges: [], stock: "ready",
+    price: 45, images: 8, post: "", added: "2026-01-25",
     shades: [{ name: "Brown Logo", color: "#B79078" }, { name: "Black Logo", color: "#7C7C7C" }],
     shadesReady: [],
     name: { ar: "Whitney Mini Hobo", en: "Whitney Mini Hobo" },
@@ -3258,7 +3270,7 @@ LP.products = [
     desc: { ar: "شنتة كروس عملية بتنلبس كروس أو على الكتف، أصلية من Michael Kors وجايبينها من أمريكا مع التاغ.", en: "A practical crossbody you can wear across the body or on the shoulder. Authentic Michael Kors, brought from the US with tags." }
   },
   {
-    id: "guess-mini-crossbody-shoulder-bag-black", brand: "guess", category: "bags", badges: [], stock: "preorder",
+    id: "guess-mini-crossbody-shoulder-bag-black", brand: "guess", category: "bags", badges: [], stock: "ready",
     price: 65, images: 5, post: "", added: "2025-11-25",
     name: { ar: "Mini Crossbody Shoulder Bag (Black)", en: "Mini Crossbody Shoulder Bag (Black)" },
     desc: { ar: "شنتة كروس عملية بتنلبس كروس أو على الكتف، أصلية من Guess وجايبينها من أمريكا مع التاغ.", en: "A practical crossbody you can wear across the body or on the shoulder. Authentic Guess, brought from the US with tags." }

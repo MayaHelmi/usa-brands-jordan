@@ -10,6 +10,9 @@
    ========================================================= */
 window.LP = window.LP || {};
 LP.tones = {
+  "sephora-beauty-insider-bag-charm-set-1": "8a8785.8edebd8d",
+  "guess-shoulder-bag-orange-1": "816b70.c7df3ac9",
+  "inc-metal-chain-belt-4": "282423.4cdc2f84",
   "michael-kors-logo-belt-grey-1": "383232.66e352b3",
   "guess-quilted-half-moon-shoulder-bag-black-1": "7d7c78.f6ef62be",
   "mac-macximal-silky-matte-lipstick-s2": "e7e6e6.ee418b10",
