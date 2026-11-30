@@ -1,8 +1,8 @@
 /* =========================================================
    Shipped photos: "tone.hash" for each one.
    tone: the photo's average colour, measured from the photo.
-   While it loads, its space shows this colour (effects.css)
-   instead of a flat grey box.
+   While it loads, its skeleton is tinted with this colour
+   (effects.css) instead of a flat grey box.
    hash: the start of the file's MD5. Photo links carry it
    (?v=…), so a replaced photo is fetched again and every
    other photo stays cached. Photos without an entry here

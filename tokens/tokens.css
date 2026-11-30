@@ -224,6 +224,9 @@
   --skeleton-short: 38%;
   --skeleton-long: 62%;
   --skeleton-block: 144px;
+  --skeleton-sweep: 1.4s;      /* the sheen crossing a photo that's still loading */
+  --skeleton-sheen: rgba(255, 255, 255, 0.55);
+  --skeleton-tint: 35%;        /* how much of the photo's own colour tints its skeleton */
   --lantern-w: 34px;
   /* Bag drawer */
   --cart-w: 440px;

@@ -146,8 +146,14 @@ LP.setImage = function (img, src, kind) {
   if (kind) img.sizes = LP.config.images.sizes[kind];
   if (set) img.srcset = set; else img.removeAttribute("srcset");
   if (tone) img.style.setProperty("--tone", tone);
+  img.classList.remove("is-loaded");
   img.src = src;
 };
+// A photo that has arrived stops showing its skeleton (effects.css)
+const markLoaded = img => { if (img.complete && img.naturalWidth) img.classList.add("is-loaded"); };
+document.addEventListener("load", e => { if (e.target instanceof HTMLImageElement) e.target.classList.add("is-loaded"); }, true);
+// Photos already in from the cache, or in the page's first HTML before this script ran
+document.addEventListener("DOMContentLoaded", () => document.querySelectorAll("img").forEach(markLoaded));
 // Thumbnails always use the small copy
 LP.thumb = src => LP.smallImage(src) || src;
 // Touch screens never show the hover photo on cards, so they don't load it

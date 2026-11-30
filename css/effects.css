@@ -61,10 +61,18 @@
   .lantern--short:nth-child(4) { display: block; }
 }
 
-/* ---------- Photos load over their own colours ----------
-   Each shipped photo carries its average colour (tones.js → LP.imgAttrs), so the space
-   it fills shows that colour instead of a grey box until it arrives. */
-img[style*="--tone"] { background-color: var(--tone); }
+/* ---------- Photos load as skeletons ----------
+   Until a photo arrives, its space is a skeleton: a soft sheen sweeps across it, tinted with
+   the photo's own colour (tones.js → LP.imgAttrs). store.js marks it .is-loaded once it's in. */
+img[style*="--tone"] { background-color: color-mix(in srgb, var(--tone) var(--skeleton-tint), var(--color-surface-sunken)); }
+img[style*="--tone"]:not(.is-loaded) {
+  background-image: linear-gradient(90deg, transparent, var(--skeleton-sheen), transparent);
+  background-size: 200% 100%;
+  background-repeat: no-repeat;
+  animation: photo-skeleton var(--skeleton-sweep) linear infinite;
+}
+@keyframes photo-skeleton { from { background-position: 150% 0; } to { background-position: -50% 0; } }
+@media (prefers-reduced-motion: reduce) { img[style*="--tone"]:not(.is-loaded) { animation: none; } }
 
 /* ---------- Page to page ----------
    Pages cross-fade instead of flashing white. A photo tapped in a grid grows into the
