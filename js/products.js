@@ -2765,9 +2765,9 @@ LP.products = [
     desc: { ar: "Quencher ProTour Tumbler 40 oz الأصلية من Stanley، بتحافظ على المشروب بارد لساعات. أصلية ١٠٠٪ وجايبينها من أمريكا.", en: "The original Stanley Quencher ProTour Tumbler 40 oz, keeps drinks cold for hours. 100% authentic, brought from the US." }
   },
   {
-    id: "calvin-klein-logo-slides-pink", brand: "calvin-klein", category: "shoes", badges: [], stock: "preorder", hidden: true,
-    images: 1, post: "", added: "2026-02-23",
-    name: { ar: "Logo Slides (Pink)", en: "Logo Slides (Pink)" },
+    id: "calvin-klein-logo-slides-pink", brand: "calvin-klein", category: "shoes", badges: [], stock: "preorder",
+    images: 6, post: "", added: "2026-02-23",
+    name: { ar: "Arin Logo Beach Slides (Pink)", en: "Arin Logo Beach Slides (Pink)" },
     desc: { ar: "شبشب سلايد أصلي من Calvin Klein، مريح للبيت والبحر والطلعات. جايبينه من أمريكا مع التاغ.", en: "Authentic Calvin Klein slides, comfy for home, the beach and quick outings. Brought from the US with tags." }
   },
   {
@@ -3298,8 +3298,8 @@ LP.products = [
     desc: { ar: "محفظة نسائية أصلية من Guess، حجمها عملي وفيها مكان للكروت والمصاري. جايبينها من أمريكا مع التاغ.", en: "An authentic Guess women's wallet with room for cards and cash. Brought from the US with tags." }
   },
   {
-    id: "coach-signature-wristlet-pouch", brand: "coach", category: "wallets", badges: [], stock: "preorder", hidden: true,
-    price: 60, images: 4, post: "", added: "2025-10-11",
+    id: "coach-signature-wristlet-pouch", brand: "coach", category: "wallets", badges: [], stock: "preorder",
+    price: 60, images: 8, post: "", added: "2025-10-11",
     name: { ar: "Corner Zip Wristlet in Signature Canvas with Stripe", en: "Corner Zip Wristlet in Signature Canvas with Stripe" },
     desc: { ar: "محفظة نسائية أصلية من Coach، حجمها عملي وفيها مكان للكروت والمصاري. جايبينها من أمريكا مع التاغ.", en: "An authentic Coach women's wallet with room for cards and cash. Brought from the US with tags." }
   },
