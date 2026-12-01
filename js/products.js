@@ -18,6 +18,7 @@ LP.brands = {
   "albeaut": "ALBEAUT",
   "almond-clear": "Almond Clear",
   "amazing-grass": "Amazing Grass",
+  "amika": "amika",
   "anastasia": "Anastasia Beverly Hills",
   "anne-klein": "Anne Klein",
   "anua": "Anua",
@@ -62,6 +63,7 @@ LP.brands = {
   "goli": "Goli",
   "got2b": "got2b",
   "greoay": "Greoay",
+  "guerlain": "Guerlain",
   "guess": "Guess",
   "hairtamin": "HAIRtamin",
   "homeoplasmine": "Homeoplasmine",
@@ -117,6 +119,7 @@ LP.brands = {
   "nyx": "NYX Professional Makeup",
   "ofra": "OFRA Cosmetics",
   "olaplex": "Olaplex",
+  "olivita": "OLIVITA",
   "on-34th": "On 34th",
   "ouai": "OUAI",
   "owala": "Owala",
@@ -160,6 +163,7 @@ LP.brands = {
 LP.brandAliases = {
   "abib": "ابيب",
   "adidas": "اديداس",
+  "amika": "اميكا",
   "anastasia": "انستازيا abh",
   "anua": "انوا",
   "arencia": "ارينسيا",
@@ -193,6 +197,7 @@ LP.brandAliases = {
   "gk-hair": "جي كي هير",
   "glow-recipe": "جلو ريسيبي",
   "goli": "جولي",
+  "guerlain": "جيرلان",
   "guess": "جيس قس",
   "hourglass": "اورجلاس هورجلاس",
   "huda-beauty": "هدى بيوتي هدي",
@@ -236,6 +241,7 @@ LP.brandAliases = {
   "nyx": "نيكس",
   "ofra": "اوفرا",
   "olaplex": "اولابلكس",
+  "olivita": "اوليفيتا",
   "ouai": "واي",
   "owala": "اوالا",
   "patrick-ta": "باتريك",
@@ -270,6 +276,62 @@ LP.brandAliases = {
 };
 
 LP.products = [
+  {
+    id: "dkny-foster-medium-fringe-satchel-chocolate", brand: "dkny", category: "bags", badges: ["new"], stock: "ready",
+    images: 5, post: "", added: "2026-12-01",
+    name: { ar: "Foster Medium Fringe Satchel (Chocolate)", en: "Foster Medium Fringe Satchel (Chocolate)" },
+    desc: { ar: "شنتة Foster من DKNY من الشامواه بلون شوكولا، مع شراشيب على الجوانب ولوغو DKNY وحزام كروس.", en: "A chocolate suede DKNY satchel with side fringe, the DKNY logo and a crossbody strap." }
+  },
+  {
+    id: "ofra-highlighter-palette-glow-up", brand: "ofra", category: "cheeks", badges: ["new"], stock: "ready",
+    images: 2, post: "", added: "2026-12-01",
+    name: { ar: "Highlighter Palette – Glow Up", en: "Highlighter Palette – Glow Up" },
+    desc: { ar: "باليت هايلايتر Glow Up من اوفرا فيها ٤ هايلايترات بدرجات ذهبية وشامبين ووردي.", en: "OFRA's Glow Up palette with four highlighters in gold, champagne and rosy tones." }
+  },
+  {
+    id: "rare-beauty-stay-vulnerable-glossy-lip-balm", brand: "rare-beauty", category: "lips", badges: ["new"], stock: "ready",
+    price: 15, images: 1, post: "", added: "2026-12-01",
+    shades: [{ name: "Nearly Neutral", color: "#94453D" }, { name: "Nearly Rose", color: "#CA4B61" }, { name: "Nearly Berry", color: "#6B202C" }, { name: "Nearly Mauve", color: "#9C4350" }, { name: "Nearly Apricot", color: "#D1585D" }, { name: "Nearly Petal", color: "#D98D88" }],
+    shadesReady: ["Nearly Apricot"],
+    name: { ar: "Stay Vulnerable Glossy Lip Balm", en: "Stay Vulnerable Glossy Lip Balm" },
+    desc: { ar: "بلسم شفايف لامع من رير بيوتي بيرطّب الشفايف وبيعطي لون خفيف ولمعة بدون ما يلزّق.", en: "A Rare Beauty glossy lip balm that hydrates and gives a soft wash of colour and shine, with no stickiness." }
+  },
+  {
+    id: "eqqualberry-bakuchiol-plumping-serum", brand: "eqqualberry", category: "skincare", badges: ["new"], stock: "ready",
+    price: 20, wasPrice: 25, images: 4, post: "", added: "2026-12-01",
+    name: { ar: "Bakuchiol Plumping Serum", en: "Bakuchiol Plumping Serum" },
+    desc: { ar: "سيروم بالباكوتشيول، بديل لطيف للريتينول، بيشد البشرة وبيخفف الخطوط الرفيعة، مع سيراميد ونياسيناميد.", en: "A bakuchiol serum, a gentle retinol alternative, that firms skin and softens fine lines, with ceramides and niacinamide." }
+  },
+  {
+    id: "eqqualberry-hyaltoin-flooding-serum", brand: "eqqualberry", category: "skincare", badges: ["new"], stock: "ready",
+    price: 20, wasPrice: 25, images: 4, post: "", added: "2026-12-01",
+    name: { ar: "Hyaltoin Flooding Serum", en: "Hyaltoin Flooding Serum" },
+    desc: { ar: "سيروم ترطيب مكثف بالهيالورونيك أسيد والألانتوين، بيرطّب وبيهدّي البشرة.", en: "An intensely hydrating serum with hyaluronic acid and allantoin that moisturises and calms skin." }
+  },
+  {
+    id: "amika-the-kure-multi-task-strength-repair-treatment", brand: "amika", category: "hair", badges: ["new"], stock: "ready",
+    images: 2, post: "", added: "2026-12-01",
+    name: { ar: "The Kure Multi-Task Strength Repair Treatment", en: "The Kure Multi-Task Strength Repair Treatment" },
+    desc: { ar: "ترطيب وترميم للشعر التالف من اميكا، بيقوّي الشعر وبيخفف التكسّر، عشان يرجع ناعم وحيوي.", en: "An amika treatment that repairs damaged hair, strengthens it and reduces breakage for soft, healthy-looking hair." }
+  },
+  {
+    id: "eucerin-radiant-tone-body-cream", brand: "eucerin", category: "body", badges: ["new"], stock: "ready",
+    images: 4, post: "", added: "2026-12-01",
+    name: { ar: "Radiant Tone Body Cream", en: "Radiant Tone Body Cream" },
+    desc: { ar: "كريم جسم من يوسرين بيساعد على تقليل مظهر البقع الداكنة وتوحيد لون الجسم، مع ترطيب ونعومة.", en: "A Eucerin body cream that helps fade the look of dark spots and even out skin tone, while moisturising." }
+  },
+  {
+    id: "olivita-minoxidil-foam-5-for-women", brand: "olivita", category: "hair", badges: ["new"], stock: "ready", hidden: true,
+    price: 38, images: 1, post: "", added: "2026-12-01",
+    name: { ar: "Minoxidil Foam 5% for Women (4-Month Supply)", en: "Minoxidil Foam 5% for Women (4-Month Supply)" },
+    desc: { ar: "فوم مينوكسيديل ٥٪ من اوليفيتا لنمو الشعر وتقويته، للنساء، بيكفي ٤ شهور.", en: "OLIVITA 5% minoxidil foam for hair growth and strength, for women, a 4-month supply." }
+  },
+  {
+    id: "guerlain-rouge-g-showtime-case", brand: "guerlain", category: "lips", badges: ["new"], stock: "ready",
+    images: 2, post: "", added: "2026-12-01",
+    name: { ar: "Rouge G Showtime Case", en: "Rouge G Showtime Case" },
+    desc: { ar: "علبة روج Rouge G من جيرلان إصدار محدود Showtime، مرصّعة بكريستالات ملوّنة ومعها مراية مزدوجة.", en: "Guerlain's limited-edition Rouge G Showtime case, covered in colourful rhinestones, with a double mirror." }
+  },
   {
     id: "michael-kors-jet-set-travel-extra-small-saffiano-tote-luggage", brand: "michael-kors", category: "bags", badges: ["new"], stock: "ready",
     images: 4, post: "", added: "2026-12-01",
@@ -479,7 +541,7 @@ LP.products = [
     desc: { ar: "قلم شفايف من تارت بلون Blushed Rose، ومعه تعليقة هدية.", en: "A tarte lip plumping liner in Blushed Rose, with a free charm." }
   },
   {
-    id: "flexitol-heel-magic", brand: "flexitol", category: "body", badges: ["new"], stock: "preorder",
+    id: "flexitol-heel-magic", brand: "flexitol", category: "body", badges: ["new"], stock: "ready",
     images: 8, post: "", added: "2026-11-30",
     name: { ar: "Heel Magic", en: "Heel Magic" },
     desc: { ar: "ستيك من فليكسيتول لتشققات الكعب والقدمين الجافة، بتبين النتيجة خلال ٣ أيام.", en: "A Flexitol stick for dry, cracked heels and feet, with visible results in 3 days." }
@@ -491,7 +553,7 @@ LP.products = [
     desc: { ar: "علبة هدية من ايف سان لوران فيها ماسكارتين Lash Clash باللون الأسود، لكثافة عالية.", en: "A YSL gift box with two Lash Clash extreme volume mascaras in Overnoir Black." }
   },
   {
-    id: "ofra-highlighter", brand: "ofra", category: "cheeks", badges: ["new"], stock: "preorder",
+    id: "ofra-highlighter", brand: "ofra", category: "cheeks", badges: ["new"], stock: "ready",
     images: 7, post: "", added: "2026-11-30",
     name: { ar: "Highlighter – Everglow", en: "Highlighter – Everglow" },
     desc: { ar: "هايلايتر Everglow من اوفرا بثلاث درجات: أبيض، شيمر محايد، ونحاسي، بتعطي لمعة حلوة للوجه.", en: "OFRA Everglow: a three-in-one highlighter in frosty white, neutral shimmer and sunset copper." }
@@ -561,7 +623,7 @@ LP.products = [
     desc: { ar: "باليت هايلايتر وبلشر من ديور، بأربع درجات لمعة للوجه والعيون. اختاري الدرجة تحت.", en: "Dior's Backstage Glow Maximizer palette: four glow shades for face and eyes. Pick your shade below." }
   },
   {
-    id: "michael-kors-cuffed-boots-camel", brand: "michael-kors", category: "shoes", badges: ["new"], stock: "preorder",
+    id: "michael-kors-cuffed-boots-camel", brand: "michael-kors", category: "shoes", badges: ["new"], stock: "ready",
     images: 4, post: "", added: "2026-11-30",
     name: { ar: "Winnie Faux Shearling Boot (Camel)", en: "Winnie Faux Shearling Boot (Camel)" },
     desc: { ar: "بوت Winnie من مايكل كورس بفرو صناعي من فوق وشعار MK.", en: "The Michael Kors Winnie boot with a faux shearling cuff and MK logo." }
@@ -973,7 +1035,7 @@ LP.products = [
     desc: { ar: "سيت من إيف سان لوران فيه 2 Candy Glaze، غلوس ستيك بيرطب وبيعطي لون ولمعة.", en: "A YSL duo of Candy Glaze lip gloss sticks for hydrating colour and shine." }
   },
   {
-    id: "jw-pei-cleo-box-top-handle-bag-black-croc", brand: "jw-pei", category: "bags", badges: ["new"], stock: "preorder",
+    id: "jw-pei-cleo-box-top-handle-bag-black-croc", brand: "jw-pei", category: "bags", badges: ["new"], stock: "ready",
     images: 5, post: "", added: "2026-11-27",
     name: { ar: "Cleo Box Shape Top Handle Bag (Black Croc)", en: "Cleo Box Shape Top Handle Bag (Black Croc)" },
     desc: { ar: "شنتة Cleo من JW PEI بشكل صندوق، جلد نباتي بنقشة التمساح باللون الأسود، مع إيد وحزام كروس.", en: "A JW PEI Cleo box bag in black croc-embossed vegan leather, with a top handle and a crossbody strap." }
@@ -1472,13 +1534,13 @@ LP.products = [
     desc: { ar: "باليت Naked3 من اربن ديكاي بدرجات وردية ناعمة.", en: "Urban Decay's Naked3 eyeshadow palette in soft pinks." }
   },
   {
-    id: "armani-stronger-with-you-gift-set", brand: "armani", category: "fragrance", badges: ["new", "set"], stock: "preorder",
+    id: "armani-stronger-with-you-gift-set", brand: "armani", category: "fragrance", badges: ["new", "set"], stock: "ready",
     images: 2, post: "", added: "2026-11-25",
     name: { ar: "Stronger With You Intensely Gift Set", en: "Stronger With You Intensely Gift Set" },
     desc: { ar: "سيت عطر رجالي Stronger With You من ارماني.", en: "Armani's Stronger With You men's fragrance gift set." }
   },
   {
-    id: "armani-acqua-di-gio-gift-set", brand: "armani", category: "fragrance", badges: ["new", "set"], stock: "preorder",
+    id: "armani-acqua-di-gio-gift-set", brand: "armani", category: "fragrance", badges: ["new", "set"], stock: "ready",
     images: 2, post: "", added: "2026-11-25",
     name: { ar: "Acqua di Giò Eau de Toilette 2-Piece Gift Set", en: "Acqua di Giò Eau de Toilette 2-Piece Gift Set" },
     desc: { ar: "سيت عطر رجالي Acqua di Giò من ارماني.", en: "Armani's Acqua di Giò men's fragrance gift set." }
@@ -2259,8 +2321,8 @@ LP.products = [
     desc: { ar: "The INKEY List Hydro-Surge Dewy Face Mist, بخة خفيفة بتعطي البشرة ترطيب فوري وبتحبس الرطوبة لغاية 12 ساعة، وبتترك الوجه بمظهر ندي وصحي بدون أي إحساس دهني. الأحلى إنه ما بخرب المكياج ولا واقي الشمس، فبتقدري تستخدميه بأي وقت خلال اليوم لتحافظي على بشرتك مرتاحة ومنتعشة.", en: "A soothing face mist that hydrates immediately and locks in moisture for up to 12 hours, leaving skin dewy—all without disrupting makeup or SPF." }
   },
   {
-    id: "panoxyl-acne-banishing-body-spray", brand: "panoxyl", category: "body", badges: [], stock: "preorder",
-    images: 4, post: "DZJ9op3iMrE", added: "2026-06-04",
+    id: "panoxyl-acne-banishing-body-spray", brand: "panoxyl", category: "body", badges: [], stock: "ready",
+    price: 24, images: 4, post: "DZJ9op3iMrE", added: "2026-06-04",
     name: { ar: "Acne Banishing Body Spray", en: "Acne Banishing Body Spray" },
     desc: { ar: "بخاخ PanOxyl Acne Banishing Body, بتركيبته اللي فيها 2% ساليسيليك أسيد بيساعد على تنظيف المسام وتقليل الحبوب، ومع النياسيناميد وفيتامين C بيساعد على توحيد لون البشرة وتحسين مظهر آثار الحبوب. كمان يحتوي على الألوفيرا لتهدئة البشرة، ورأس البخاخ 360 درجة بوصل بسهولة لكل المناطق.", en: "A body spray with 2% salicylic acid, niacinamide, vitamin C, witch hazel and aloe that helps clear breakouts. The 360° nozzle reaches the back easily." }
   },
@@ -3107,7 +3169,7 @@ LP.products = [
     desc: { ar: "معجون الاسنان للتبيض من يوثيمول, يزيل البقع الموجودة على الاسنان ويمنع ظهور بقع جديدة، ينعش النفس لمدة ١٢ ساعة، ويقي الاسنان من التسوس والتهاب اللثة.", en: "A whitening toothpaste that removes stains, freshens breath for 12 hours and brightens teeth, with vitamin E and fluoride." }
   },
   {
-    id: "nyx-brow-glue-crazy-lift", brand: "nyx", category: "eyes", badges: [], stock: "preorder",
+    id: "nyx-brow-glue-crazy-lift", brand: "nyx", category: "eyes", badges: [], stock: "ready",
     price: 12, images: 12, post: "DTk-9R3CL19", added: "2026-01-16",
     name: { ar: "The Brow Glue Crazy Lift", en: "The Brow Glue Crazy Lift" },
     desc: { ar: "كريزي ليفت جل الحواجب من NYX، جل حواجب شفاف يرفع ويثبت الحواجب حتى ١٦ ساعه، بدون تكتل او ملمس قاسي، ومعه مشط مدمج.", en: "A clear brow gel with a built-in comb that lifts and locks every brow hair with a flake-proof, sweat-resistant hold." }
@@ -3197,8 +3259,8 @@ LP.products = [
     desc: { ar: "الريتنال شوت يحتوي على نسبة مركّزة من الريتنال، وهو شكل متطور من فيتامين A بيساعد يسرّع تجديد الخلايا ويشد البشرة بشكل واضح دوره يقلل الخطوط الرفيعة ويعزز نعومة البشرة ويعطيها مظهر مشدود وصحي تركيبته خفيفة وسريعة الامتصاص، ومناسبة للاستخدام الليلي لنتائج أوضح على مرونة البشرة ونضارتها.", en: "A concentrated retinal booster that speeds up skin renewal and helps firm and smooth the skin." }
   },
   {
-    id: "eqqualberry-nad-peptide-boosting-serum", brand: "eqqualberry", category: "skincare", badges: [], stock: "preorder",
-    price: 25, images: 1, post: "DSAiF69CPLz", added: "2025-12-08",
+    id: "eqqualberry-nad-peptide-boosting-serum", brand: "eqqualberry", category: "skincare", badges: [], stock: "ready",
+    price: 20, wasPrice: 25, images: 1, post: "DSAiF69CPLz", added: "2025-12-08",
     name: { ar: "NAD+ Peptide Boosting Serum", en: "NAD+ Peptide Boosting Serum" },
     desc: { ar: "سيروم NAD+ يحفّز الطاقة داخل الخلايا ويعيد تجددها لتبدو أصغر سناً وأكثر حيوية الببتيدات النشطة: تقوي ألياف الكولاجين والإيلاستين، تستعيد البشرة شدها ومرونتها مضادات الأكسدة والمستخلصات النباتية المهدئة: تحمي البشرة وتمنحها شعورًا بالراحة والنعومة.", en: "A Korean skincare product focusing on anti-aging by boosting cellular energy (NAD+), collagen (peptides), hydration (ceramides, hyaluronic acid), and antioxidants for firmer, plumper, brighter skin, suitable for mature or tired skin." }
   },
