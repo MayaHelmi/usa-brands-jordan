@@ -277,6 +277,30 @@ LP.brandAliases = {
 
 LP.products = [
   {
+    id: "stanley-iceflow-flip-straw-tumbler-lilac", brand: "stanley", category: "home", badges: ["new"], stock: "ready",
+    images: 3, post: "", added: "2026-12-02",
+    name: { ar: "IceFlow Flip Straw Tumbler (Lilac)", en: "IceFlow Flip Straw Tumbler (Lilac)" },
+    desc: { ar: "كاسة ستانلي IceFlow بلون ليلكي، مع شفّاطة بتنطوي ومسكة، بتحافظ على برودة المشروب.", en: "A lilac Stanley IceFlow tumbler with a flip straw and carry handle that keeps drinks cold." }
+  },
+  {
+    id: "kayali-marshmallow-candy-mini-duo", brand: "kayali", category: "fragrance", badges: ["new", "set"], stock: "ready",
+    images: 8, post: "", added: "2026-12-02",
+    name: { ar: "Marshmallow Candy Mini Duo", en: "Marshmallow Candy Mini Duo" },
+    desc: { ar: "سيت عطور ميني من كيالي فيه Yum Boujee Marshmallow 81 و Vanilla Candy Rock Sugar 42، كل واحد ٥ مل.", en: "A KAYALI mini duo with Yum Boujee Marshmallow | 81 and Vanilla Candy Rock Sugar | 42, 5 ml each." }
+  },
+  {
+    id: "guess-logo-slide-sandals-brown", brand: "guess", category: "shoes", badges: ["new"], stock: "ready", hidden: true,
+    images: 1, post: "", added: "2026-12-02",
+    name: { ar: "Logo Slide Sandals (Brown)", en: "Logo Slide Sandals (Brown)" },
+    desc: { ar: "شحاطة من جس بقماش اللوغو البني وقطعة G ذهبية، مقاس ٣٧، عليها تنزيلات.", en: "GUESS slides in brown logo fabric with a gold G hardware, size 37, on sale." }
+  },
+  {
+    id: "unknown-6-shade-eyeshadow-palette", brand: "unknown", category: "eyes", badges: ["new"], stock: "ready", hidden: true,
+    images: 1, post: "", added: "2026-12-02",
+    name: { ar: "6-Shade Eyeshadow Palette", en: "6-Shade Eyeshadow Palette" },
+    desc: { ar: "باليت ظلال عيون بـ٦ ألوان: كريمي، شامبين لامع، موف، بنفسجي غليتر، فضي لامع وبني.", en: "A six-shade eyeshadow palette in cream, shimmery champagne, mauve, plum glitter, metallic silver and brown." }
+  },
+  {
     id: "dkny-foster-medium-fringe-satchel-chocolate", brand: "dkny", category: "bags", badges: ["new"], stock: "ready",
     images: 5, post: "", added: "2026-12-01",
     name: { ar: "Foster Medium Fringe Satchel (Chocolate)", en: "Foster Medium Fringe Satchel (Chocolate)" },
@@ -2388,7 +2412,7 @@ LP.products = [
     desc: { ar: "شنتة توت واسعة بتوسع كل أغراضك، أصلية من DKNY وجايبينها من أمريكا مع التاغ.", en: "A roomy tote that fits all your everyday essentials. Authentic DKNY, brought from the US with tags." }
   },
   {
-    id: "nutrafol-womens-hair-serum", brand: "nutrafol", category: "hair", badges: [], stock: "preorder",
+    id: "nutrafol-womens-hair-serum", brand: "nutrafol", category: "hair", badges: [], stock: "ready",
     images: 4, post: "DYNM_34CM7L", added: "2026-05-11",
     name: { ar: "Women's Hair Serum", en: "Women's Hair Serum" },
     desc: { ar: "سيروم الشعر من Nutrafol رح يعطي شعرك عناية خفيفة من غير ما يترك أي إحساس دهني. تركيبته نباتية، سريعة الامتصاص وبتساعد الشعر يبين أكثف وأقوى مع الاستخدام، وكمان بيعطي لمعة وحيوية بتخلي الشعر شكله صحي ومرتب طول اليوم.", en: "A lightweight, fast-absorbing vegan hair serum that supports visibly thicker, stronger hair." }
@@ -2826,7 +2850,7 @@ LP.products = [
     desc: { ar: "كونسيلر Tarte CC Full Coverage Undereye Color Corrector الحل المثالي للهالات والتصبغات تحت العين تركيبته كـ CC كونسيلر بتعطي تغطية عالية وبتوحد لون المنطقة تحت العين، فبتخفي الهالات واللون الغامق فوراً وبتعطي مظهر أفتح وأنعم. خفيف على البشرة وسهل الدمج.", en: "A multitasking, full coverage CC that supports the coverage of under-eye discolorations and dark circles." }
   },
   {
-    id: "almond-clear-level-2-mandelic-acid-body-serum", brand: "almond-clear", category: "body", badges: [], stock: "preorder",
+    id: "almond-clear-level-2-mandelic-acid-body-serum", brand: "almond-clear", category: "body", badges: [], stock: "ready",
     price: 35, images: 11, post: "DVpFOXoCNHn", added: "2026-03-08",
     name: { ar: "Level 2 Mandelic Acid Body Serum", en: "Level 2 Mandelic Acid Body Serum" },
     desc: { ar: "سيروم Almond Clear Level 2 الحل المثالي لمشاكل حبوب الجسم والـ folliculitis! تركيبته المتطورة مع حمض الماندليك بتساعد تقشر البشرة بلطف، تقلل الحبوب والالتهابات، وتوحد مظهر الجلد. مناسب لمناطق الظهر، الصدر، المؤخرة، الفخذين والكتفين، وبيشتغل على تنظيف المسام وتهدئة البشرة بدون ما يسبب جفاف.", en: "A body serum with mandelic acid for body acne and folliculitis on the back, chest, shoulders and thighs." }
@@ -3006,9 +3030,10 @@ LP.products = [
     desc: { ar: "مات ليب بالم من نيكس، بيعطي ترطيب قوي ولون طبيعي وبيجي مات، بدون ما ينشف الشفايف.", en: "Soft-matte buildable lip color infused with mochi rice powder and sugar ceramides." }
   },
   {
-    id: "nyx-buttermelt-highlighter", brand: "nyx", category: "face", badges: [], stock: "preorder",
+    id: "nyx-buttermelt-highlighter", brand: "nyx", category: "face", badges: [], stock: "ready",
     price: 14, images: 11, post: "DUXYNAQCChW", added: "2026-02-05",
     shades: [{ name: "05 Bright Butta", color: "#E4D2BD" }, { name: "10 Glaze it Butta", color: "#EEC3A7" }, { name: "15 U Butta Werk", color: "#F8B7CF" }, { name: "20 Butta Mint", color: "#B5D2C3" }, { name: "25 Butta Than Gold", color: "#E9D0A2" }, { name: "30 Butta Bling", color: "#EDB275" }, { name: "35 Butta in Bronze", color: "#DE9C80" }, { name: "40 No 1 Butta", color: "#D2BADD" }, { name: "45 Butta In Black", color: "#967D7A" }],
+    shadesReady: ["15 U Butta Werk"],
     name: { ar: "Buttermelt Highlighter", en: "Buttermelt Highlighter" },
     desc: { ar: "هايلايتر نيكس بتر ملت، بيندمج بسهوله على البشرة زي الكريم بيعطي لمعه قوية وناعمة.", en: "A shimmer highlighter that blends like a powder and glides like butter for a high-impact glow." }
   },
