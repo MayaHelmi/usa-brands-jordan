@@ -277,6 +277,19 @@ LP.brandAliases = {
 
 LP.products = [
   {
+    id: "dkny-paula-commuter-tote", brand: "dkny", category: "bags", badges: ["new"], stock: "preorder",
+    images: 3, post: "", added: "2026-12-02",
+    shades: [{ name: "Black", color: "#3B393A" }, { name: "Aged Wine", color: "#573133" }],
+    name: { ar: "Paula Commuter Tote", en: "Paula Commuter Tote" },
+    desc: { ar: "شنتة توت Paula من DKNY بإيدين معقودين ولوغو DKNY، ومعها جزدان صغير منفصل.", en: "The DKNY Paula tote with knotted handles and a DKNY logo, with a matching detachable pouch." }
+  },
+  {
+    id: "dkny-willa-satchel-hot-cocoa", brand: "dkny", category: "bags", badges: ["new"], stock: "preorder", hidden: true,
+    images: 1, post: "", added: "2026-12-02",
+    name: { ar: "Willa Satchel (Hot Cocoa)", en: "Willa Satchel (Hot Cocoa)" },
+    desc: { ar: "شنتة Willa من DKNY بلون Hot Cocoa، بإيدين وحزام كتف.", en: "The DKNY Willa satchel in Hot Cocoa, with top handles and a shoulder strap." }
+  },
+  {
     id: "tarte-limited-edition-tartelette-tubing-mascara", brand: "tarte", category: "eyes", badges: ["new", "limited"], stock: "ready",
     images: 6, post: "", added: "2026-12-02",
     name: { ar: "Limited-Edition tartelette Tubing Mascara", en: "Limited-Edition tartelette Tubing Mascara" },
