@@ -1453,7 +1453,7 @@ LP.products = [
     desc: { ar: "سيت فراشي The Total من سيفورا كولكشن مع شنتة.", en: "A Sephora Collection set of face and eye brushes with a clear case." }
   },
   {
-    id: "makeup-by-mario-f-series-dual-ended-brushes", brand: "makeup-by-mario", category: "tools", badges: ["new"], stock: "preorder",
+    id: "makeup-by-mario-f-series-dual-ended-brushes", brand: "makeup-by-mario", category: "tools", badges: ["new"], stock: "ready",
     images: 8, post: "", added: "2026-11-25",
     name: { ar: "F Series Dual-Ended Face Brushes", en: "F Series Dual-Ended Face Brushes" },
     desc: { ar: "فراشي وجه بطرفين من ميكب باي ماريو: F1 للكريمات، F2 للبودرة والبرونزر، F3 للهايلايتر والبلشر، F4 للفاونديشن.", en: "Makeup by Mario dual-ended face brushes: F1 for cream formulas, F2 for powders and bronzer, F3 for highlighter and blush, F4 for foundation." }
