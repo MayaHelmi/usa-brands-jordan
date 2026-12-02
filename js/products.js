@@ -277,6 +277,38 @@ LP.brandAliases = {
 
 LP.products = [
   {
+    id: "tarte-limited-edition-tartelette-tubing-mascara", brand: "tarte", category: "eyes", badges: ["new", "limited"], stock: "ready",
+    images: 6, post: "", added: "2026-12-02",
+    name: { ar: "Limited-Edition tartelette Tubing Mascara", en: "Limited-Edition tartelette Tubing Mascara" },
+    desc: { ar: "ماسكارا tartelette tubing من تارت بإصدار محدود للأعياد، غطاها مرصّع بالكريستال، بتطوّل الرموش وبتدوم ٢٤ ساعة بدون تكتل.", en: "tarte's tartelette tubing mascara in a limited-edition holiday pack with a crystal cap, for long, smudge-free lashes that last 24 hours." }
+  },
+  {
+    id: "mac-fix-plus-setting-spray", brand: "mac", category: "face", badges: ["new"], stock: "ready",
+    images: 4, post: "", added: "2026-12-02",
+    name: { ar: "Fix+ Setting Spray", en: "Fix+ Setting Spray" },
+    desc: { ar: "سبراي Fix+ من ماك، بيثبّت المكياج وبيرطب البشرة وبيعطيها انتعاش.", en: "MAC's Fix+ setting spray that sets makeup while hydrating and refreshing skin." }
+  },
+  {
+    id: "mac-fix-plus-magic-radiance-setting-spray", brand: "mac", category: "face", badges: ["new"], stock: "ready",
+    images: 4, post: "", added: "2026-12-02",
+    name: { ar: "Fix+ Magic Radiance Setting Spray", en: "Fix+ Magic Radiance Setting Spray" },
+    desc: { ar: "سبراي Fix+ Magic Radiance من ماك بفيتامين C والهيالورونيك أسيد، بيرطب وبيعطي لمعة ندية.", en: "MAC Fix+ Magic Radiance, a hydrating setting spray with vitamin C and hyaluronic acid for a dewy glow." }
+  },
+  {
+    id: "mac-fix-stay-over-setting-spray", brand: "mac", category: "face", badges: ["new"], stock: "ready",
+    images: 4, post: "", added: "2026-12-02",
+    name: { ar: "Fix+ Stay Over Alcohol-Free Setting Spray", en: "Fix+ Stay Over Alcohol-Free Setting Spray" },
+    desc: { ar: "سبراي تثبيت Fix+ Stay Over من ماك بدون كحول، بيثبّت المكياج لساعات طويلة وبيرطب البشرة.", en: "MAC Fix+ Stay Over, an alcohol-free, hydrating setting spray that locks makeup in for hours." }
+  },
+  {
+    id: "charlotte-tilbury-hollywood-flawless-filter", brand: "charlotte-tilbury", category: "face", badges: ["new"], stock: "ready",
+    images: 5, post: "", added: "2026-12-02",
+    shades: [{ name: "1 - Fair", color: "#F3D6C6" }, { name: "2 - Fair", color: "#F0CEBA" }, { name: "2.5 - Fair", color: "#E0AF81" }, { name: "3 - Fair", color: "#EDC2AB" }, { name: "4 - Medium", color: "#E2C3AB" }, { name: "4.5 - Medium", color: "#DFB195" }, { name: "5 - Tan", color: "#EBBA9D" }, { name: "5.5 - Tan", color: "#E0B487" }, { name: "6 - Tan", color: "#E7B393" }, { name: "6.5 - Deep", color: "#C88E69" }, { name: "7 - Deep", color: "#D89F84" }, { name: "8 - Deep", color: "#B28167" }],
+    shadesReady: ["1 - Fair", "2 - Fair", "2.5 - Fair", "3 - Fair", "4 - Medium", "4.5 - Medium", "5 - Tan", "5.5 - Tan", "6 - Tan", "6.5 - Deep", "7 - Deep", "8 - Deep"],
+    name: { ar: "Hollywood Flawless Filter", en: "Hollywood Flawless Filter" },
+    desc: { ar: "فلتر Hollywood Flawless من شارلوت تيلبوري، بيوحّد البشرة وبيعطيها لمعة طبيعية، بينحط لحاله أو تحت أو فوق الفاونديشن.", en: "Charlotte Tilbury's Hollywood Flawless Filter, a complexion booster that blurs and gives a natural glow, worn alone, under or over foundation." }
+  },
+  {
     id: "stanley-iceflow-flip-straw-tumbler-lilac", brand: "stanley", category: "home", badges: ["new"], stock: "ready",
     images: 3, post: "", added: "2026-12-02",
     name: { ar: "IceFlow Flip Straw Tumbler (Lilac)", en: "IceFlow Flip Straw Tumbler (Lilac)" },
@@ -2907,9 +2939,10 @@ LP.products = [
     desc: { ar: "تارت كوريكتور بعمل تغطية قوية بس بنفس الوقت مرطّبة وما تنشف تحت العين، هاد هو الخيار الصح! بيوحّد لون البشرة، بفتح المنطقة، وبيعالج مظهر الهالات، التصبغات والاحمرار بطريقة طبيعية ومن غير ما يبين تقيل على البشرة. قوامه كريمي وناعم.", en: "A moisturising, full-coverage colour corrector that evens skin tone and neutralises dark spots and redness." }
   },
   {
-    id: "hourglass-vanish-airbrush-concealer", brand: "hourglass", category: "face", badges: [], stock: "preorder",
+    id: "hourglass-vanish-airbrush-concealer", brand: "hourglass", category: "face", badges: [], stock: "ready",
     price: 35, images: 11, post: "DVXEmFEiOgu", added: "2026-03-01",
     shades: [{ name: "Birch 1 - Very Fair - Neutral", color: "#C0A48C" }, { name: "Stone 1.3 - Very Fair - Cool Pink", color: "#C19F91" }, { name: "Sand 1.45 - Fair - Neutral", color: "#C9A28F" }, { name: "Creme 1.5 - Fair - Cool Pink", color: "#BF9981" }, { name: "Bisque 1.8 - Fair - Neutral", color: "#B58B77" }, { name: "Cotton 2 - Fair - Warm Golden", color: "#BA9E80" }, { name: "Willow 2.3 - Fair - Neutral", color: "#BF8974" }, { name: "Silk 2.5 - Light - Cool Pink", color: "#B68573" }, { name: "Oat 3 - Light - Warm Olive", color: "#C3A280" }, { name: "Ecru 3.3 - Light - Cool Rosy", color: "#C59A7D" }, { name: "Cedar 3.5 - Light - Neutral", color: "#BE9577" }, { name: "Drift 3.8 - Light - Warm Peach", color: "#B58170" }, { name: "Pearl 4 - Light Medium - Warm Rosy", color: "#B58474" }, { name: "Fawn 4.5 - Light Medium - Warm Golden", color: "#BC8E73" }, { name: "Sepia 5 - Light Medium - Warm Neutral", color: "#AE806F" }, { name: "Apricot 5.5 - Medium - Warm Rosy", color: "#B07F6F" }, { name: "Beech 6 - Medium - Warm Golden", color: "#AC7D6B" }, { name: "Khaki 6.25 - Medium - Warm Peach", color: "#B77F69" }, { name: "Sienna 6.5 - Medium - Cool Rosy", color: "#A57562" }, { name: "Suede 6.6 - Medium - Neutral", color: "#B07C6C" }, { name: "Topaz 7 - Medium - Warm Peach", color: "#AA7966" }, { name: "Dune 7.5 - Medium - Warm Golden", color: "#A97962" }, { name: "Flax 8 - Medium - Warm Olive", color: "#A47359" }, { name: "Valley 8.25 - Medium Deep - Warm Golden", color: "#B27D5F" }, { name: "Maple 8.5 - Medium Deep - Warm Peach", color: "#A17257" }, { name: "Umber 9 - Medium Deep - Warm Peach", color: "#996C53" }, { name: "Teak 9.5 - Medium Deep - Neutral", color: "#9C6E54" }, { name: "Brandy 10 - Medium Deep - Cool Pink", color: "#95644C" }, { name: "Velvet 10.5 - Deep - Cool Rosy", color: "#956049" }, { name: "Mocha 11 - Deep - Warm Olive", color: "#976245" }, { name: "Clove 11.4 - Rich Deep - Neutral", color: "#70453E" }, { name: "Anise 11.5 - Deep - Neutral Rosy", color: "#6C433D" }],
+    shadesReady: ["Birch 1 - Very Fair - Neutral", "Stone 1.3 - Very Fair - Cool Pink", "Sand 1.45 - Fair - Neutral", "Creme 1.5 - Fair - Cool Pink", "Bisque 1.8 - Fair - Neutral", "Cotton 2 - Fair - Warm Golden", "Willow 2.3 - Fair - Neutral", "Silk 2.5 - Light - Cool Pink", "Oat 3 - Light - Warm Olive", "Ecru 3.3 - Light - Cool Rosy", "Cedar 3.5 - Light - Neutral", "Drift 3.8 - Light - Warm Peach", "Pearl 4 - Light Medium - Warm Rosy", "Fawn 4.5 - Light Medium - Warm Golden", "Sepia 5 - Light Medium - Warm Neutral", "Apricot 5.5 - Medium - Warm Rosy", "Beech 6 - Medium - Warm Golden", "Khaki 6.25 - Medium - Warm Peach", "Sienna 6.5 - Medium - Cool Rosy", "Suede 6.6 - Medium - Neutral", "Topaz 7 - Medium - Warm Peach", "Dune 7.5 - Medium - Warm Golden", "Flax 8 - Medium - Warm Olive", "Valley 8.25 - Medium Deep - Warm Golden", "Maple 8.5 - Medium Deep - Warm Peach", "Umber 9 - Medium Deep - Warm Peach", "Teak 9.5 - Medium Deep - Neutral", "Brandy 10 - Medium Deep - Cool Pink", "Velvet 10.5 - Deep - Cool Rosy", "Mocha 11 - Deep - Warm Olive", "Clove 11.4 - Rich Deep - Neutral", "Anise 11.5 - Deep - Neutral Rosy"],
     name: { ar: "Vanish Airbrush Concealer", en: "Vanish Airbrush Concealer" },
     desc: { ar: "كونسيلر Hourglass Vanish Airbrush بيعطيك تغطية كاملة من أول لمسة بدون ما يبين على البشرة، قوامه خفيف كتير بس بنفس الوقت بخبّي الهالات والعيوب بطريقة طبيعية وفينيش ايربرش ناعم كأنه فلتر. بثبت لحد 16 ساعة، ما بكتّل ولا بنشف تحت العين.", en: "A weightless liquid concealer that instantly delivers full, undetectable coverage with an airbrushed finish for up to 16-hour wear." }
   },
